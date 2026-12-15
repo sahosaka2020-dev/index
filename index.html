@@ -3,15 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f6f4ef">
+<meta name="theme-color" content="#2b2a27">
+<link rel="manifest" href="manifest.json">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="資産管理">
 <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
 <link rel="apple-touch-icon" href="data:image/png;base64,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">
-<title>複式簿記の資産管理（Safari版）</title>
-<meta name="claude:search" content="iPhone・iPad の Safari 向けの、複式簿記で家計と資産を管理する家計簿アプリ。ホーム画面に追加してアプリのように使える。支出・収入・振替を借方と貸方で記録し、銀行口座、クレジットカード、証券口座と保有銘柄を登録して残高と評価額を管理する。月次・年次の収支集計、科目別の内訳、貸借対照表、損益計算書、残高試算表を表示する。銀行明細CSVの取り込みとバックアップにも対応。">
+<title>複式簿記の資産管理</title>
+<meta name="claude:search" content="複式簿記で家計と資産を管理するスマホ対応（Android・iPhone の Safari）の家計簿アプリ。Firebase で端末間の同期ができ、オフラインでも入力できる。支出・収入・振替を借方と貸方で記録し、銀行口座、クレジットカード、証券口座と保有銘柄を登録して残高と評価額を管理する。月次・年次の収支集計、科目別の内訳、貸借対照表、損益計算書、残高試算表を表示する。銀行明細CSVの取り込みとバックアップにも対応。">
 <style>
   :root {
     color-scheme: light;
@@ -19,6 +20,7 @@
     --income: #2f8f6b; --expense: #d2603f; --accent: #2f5d8f; --radius: 14px;
   }
   * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
   html { -webkit-text-size-adjust: 100%; }
   body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.6; overflow-x: hidden; overflow-x: clip;
     font-family: "Hiragino Sans", "Yu Gothic UI", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP", system-ui, sans-serif;
@@ -47,7 +49,7 @@
   .pos { color: var(--income); } .neg { color: var(--expense); }
   label { display: block; font-size: 13px; color: var(--sub); margin-bottom: 4px; }
   input, select, button { font: inherit; }
-  input[type=text], input[type=number], input[type=date], input[type=month], select {
+  input[type=text], input[type=email], input[type=password], input[type=number], input[type=date], input[type=month], select, textarea {
     width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); min-height: 42px; }
   input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
   .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
@@ -77,6 +79,9 @@
   .sticky th:first-child, .sticky td:first-child { position: sticky; left: 0; z-index: 1; white-space: nowrap; box-shadow: 1px 0 0 var(--line); }
   td select, td input[type=number] { padding: 5px 8px; font-size: 13px; min-width: 100px; min-height: 34px; }
   .tag { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 99px; background: #eaf0f7; color: var(--accent); margin-left: 4px; white-space: nowrap; }
+  textarea { font-family: ui-monospace, Menlo, monospace; font-size: 13px; resize: vertical; }
+  pre { background: #f3efe7; border-radius: 10px; padding: 10px; font-size: 12px; overflow-x: auto; }
+  details summary { cursor: pointer; color: var(--accent); font-size: 14px; margin-top: 10px; }
   .accops { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
   .accops:empty { display: none; }
   .det { display: block; font-size: 12px; color: var(--sub); }
@@ -99,7 +104,7 @@
     .cards { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
     .grid, .grid3, .two { grid-template-columns: minmax(0, 1fr); }
     .modes { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-    input[type=text], input[type=number], input[type=date], input[type=month], select { font-size: 16px; min-height: 44px; }
+    input[type=text], input[type=email], input[type=password], input[type=number], input[type=date], input[type=month], select, textarea { font-size: 16px; min-height: 44px; }
     .btn { min-height: 44px; }
     .mini { padding: 8px 12px; font-size: 13px; }
     .nb { width: 44px; height: 44px; }
@@ -119,7 +124,7 @@
   input[type=checkbox] { width: 20px; height: 20px; }
   dialog.fb { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 60; margin: 0; box-shadow: 0 0 0 100vmax rgba(0,0,0,.4); }
   @media (pointer: coarse) {
-    input[type=text], input[type=number], input[type=date], input[type=month], select, td select, td input[type=number] { font-size: 16px; }
+    input[type=text], input[type=email], input[type=password], input[type=number], input[type=date], input[type=month], select, textarea, td select, td input[type=number] { font-size: 16px; }
   }
   @media (max-width: 720px) { body.kb .tabs { display: none; } }
   @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
@@ -129,7 +134,7 @@
 <div class="wrap">
   <header>
     <div>
-      <h1>複式簿記の資産管理 <span class="tag">Safari版</span></h1>
+      <h1>複式簿記の資産管理</h1>
       <p class="hint">すべての取引を「借方／貸方」で記録し、口座残高と有価証券をまとめて管理します。</p>
       <p class="sync" id="sync"></p>
     </div>
@@ -205,6 +210,54 @@
 
   <!-- 口座・残高 -->
   <section id="tab-accounts" hidden>
+    <div class="card" id="fbCard">
+      <h2>Android と iPhone でデータを共有する（同期）</h2>
+      <p class="hint" id="fbStatus"></p>
+      <div id="fbSetup">
+        <p class="hint">Google の無料サービス Firebase を使い、同じアカウントでログインした端末どうしでデータを共有します。Firebase で登録したウェブアプリの設定（firebaseConfig）か、別の端末で作った「設定リンク」を貼り付けてください。</p>
+        <label for="fbCfg" style="margin-top:10px">firebaseConfig または設定リンク</label>
+        <textarea id="fbCfg" rows="6" placeholder='const firebaseConfig = { apiKey: "...", authDomain: "...", projectId: "...", ... };'></textarea>
+        <div class="actions"><button class="btn" type="button" id="fbSave">設定を保存</button></div>
+        <details><summary>Firestore のセキュリティルール（コピー用）</summary>
+<pre id="fbRules">rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid}/{document=**} {
+      allow read, write: if request.auth != null &amp;&amp; request.auth.uid == uid;
+    }
+  }
+}</pre>
+          <button class="mini" type="button" id="fbRulesCopy">ルールをコピー</button>
+        </details>
+      </div>
+      <div id="fbLogin" hidden>
+        <div class="grid" style="margin-top:10px">
+          <div><label for="fbEmail">メールアドレス</label><input type="email" id="fbEmail" autocomplete="username" autocapitalize="off" spellcheck="false"></div>
+          <div><label for="fbPass">パスワード（6文字以上）</label><input type="password" id="fbPass" autocomplete="current-password"></div>
+        </div>
+        <div class="actions">
+          <button class="btn" type="button" id="fbIn">ログイン</button>
+          <button class="btn ghost" type="button" id="fbUp">新規登録</button>
+          <button class="btn ghost" type="button" id="fbGoogle">Google でログイン</button>
+          <button class="mini" type="button" id="fbReset">パスワードを忘れた</button>
+        </div>
+        <p class="hint">どの端末でも同じアカウントでログインしてください。iPhone でホーム画面から使う場合は、メールアドレスでのログインが確実です。</p>
+      </div>
+      <div id="fbOn" hidden>
+        <p style="margin:10px 0 0">ログイン中：<b id="fbWho"></b></p>
+        <div class="actions"><button class="btn" type="button" id="fbNow">今すぐ同期</button><button class="btn ghost" type="button" id="fbOut">ログアウト</button></div>
+      </div>
+      <div class="actions" hidden id="fbRetry"><button class="btn ghost" type="button" id="fbRetryBtn">再読み込みして同期を準備</button></div>
+      <div id="fbLinkBox" hidden>
+        <h3>他の端末で使い始めるとき</h3>
+        <p class="hint">このリンクを LINE などで送って開くと、同期の設定が入ります。そのあと同じアカウントでログインしてください。</p>
+        <input type="text" id="fbLink" readonly aria-label="設定リンク">
+        <div class="actions"><button class="btn ghost" type="button" id="fbCopy">設定リンクをコピー</button><button class="btn ghost" type="button" id="fbShare" hidden>LINE などで送る</button></div>
+      </div>
+      <p class="error" id="fbErr" role="alert"></p>
+      <div class="actions" id="fbClearWrap" hidden></div>
+    </div>
+
     <div class="card">
       <h2>口座と勘定科目</h2>
       <p class="hint">銀行口座・クレジットカード・証券口座を種類ごとに登録できます。「残高を入力」で実際の残高を入れると、帳簿との差額を自動で仕訳します。</p>
@@ -399,6 +452,12 @@
   <div class="actions"><button class="btn" type="button" id="acOk">保存</button><button class="btn ghost" type="button" id="acNo">キャンセル</button><span style="flex:1"></span><span id="acDel"></span></div>
 </dialog>
 
+<dialog id="cfDlg">
+  <h2>どちらのデータを使いますか？</h2>
+  <p class="hint" id="cfText" style="white-space:pre-line"></p>
+  <div class="actions"><button class="btn" type="button" id="cfRemote">クラウドのデータを使う</button><button class="btn ghost" type="button" id="cfLocal">この端末のデータで上書き</button><button class="btn ghost" type="button" id="cfNo">キャンセル</button></div>
+</dialog>
+
 <div id="toast" role="status"></div>
 
 <script>
@@ -567,10 +626,43 @@
   }
   function commit() { state.updatedAt = Date.now(); save(); schedulePush(); renderAll(); }
 
-  /* ---------- クラウド同期（Claude 上で開いたとき） ---------- */
-  var sync = { db: null, base: "", last: {}, ready: false, timer: null, busy: false, again: false };
-  function syncStatus(t) { $("sync").textContent = t; }
-  function localNote() { return canSave ? "データはこの端末のブラウザに保存されます。" : "この画面ではデータを自動保存できません。バックアップを保存してください。"; }
+  /* ---------- 同期（Firebase／Claude）とオフライン ---------- */
+  var FB_VER = "10.14.1", CFG_KEY = "shisan-fb-config", SYNCID_KEY = "shisan-sync-id";
+  var sync = { be: null, last: {}, ready: false, timer: null, pending: false, busy: false, again: false, starting: false };
+  var fb = { cfg: null, auth: null, fs: null, user: null, failed: false };
+  function lsGet(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { if (v == null) window.localStorage.removeItem(k); else window.localStorage.setItem(k, v); } catch (e) {} }
+  function syncStatus(t) { $("sync").textContent = t; var x = $("fbStatus"); if (x) x.textContent = t; }
+  function offline() { return navigator.onLine === false; }
+  function localNote() {
+    if (!canSave) return "この画面ではデータを自動保存できません。バックアップを保存してください。";
+    if (offline()) return "オフラインです。入力はこの端末に保存されます。";
+    return "データはこの端末に保存されます。";
+  }
+  function okText() { return "同期済み（" + sync.be.label + "）：Android と iPhone で同じデータを使えます。"; }
+  function offText() { return "オフラインです。入力はこの端末に保存し、つながったら自動で同期します。"; }
+  function errText(e) {
+    var c = (e && e.code) || "";
+    var M = {
+      "auth/invalid-credential": "メールアドレスかパスワードが違います。",
+      "auth/wrong-password": "メールアドレスかパスワードが違います。",
+      "auth/user-not-found": "このメールアドレスは登録されていません。「新規登録」を押してください。",
+      "auth/invalid-login-credentials": "メールアドレスかパスワードが違います。",
+      "auth/email-already-in-use": "このメールアドレスは登録済みです。「ログイン」を押してください。",
+      "auth/weak-password": "パスワードは6文字以上にしてください。",
+      "auth/invalid-email": "メールアドレスの形が正しくありません。",
+      "auth/missing-password": "パスワードを入力してください。",
+      "auth/unauthorized-domain": "Firebase の「承認済みドメイン」に、このページのドメイン（" + location.hostname + "）を追加してください。",
+      "auth/operation-not-allowed": "Firebase の Authentication で、このログイン方法を有効にしてください。",
+      "auth/popup-closed-by-user": "ログインの画面が閉じられました。",
+      "auth/network-request-failed": "インターネットにつながっていません。",
+      "auth/too-many-requests": "試行回数が多すぎます。しばらく待ってからお試しください。",
+      "permission-denied": "Firestore のセキュリティルールを確認してください（このページの説明にあるルールを貼り付けて公開）。",
+      "unavailable": "オフラインのため同期できません。つながったら自動で同期します。",
+      "failed-precondition": "Firestore データベースが作成されていない可能性があります。"
+    };
+    return M[c] || (offline() ? offText() : "同期でエラーが起きました（" + (c || "不明") + "）。入力はこの端末に保存されています。");
+  }
   function splitDocs() {
     var docs = { meta: { k: "meta", accounts: state.accounts, holdings: state.holdings, seq: state.seq, updatedAt: state.updatedAt } };
     state.entries.forEach(function (e) {
@@ -580,65 +672,210 @@
     Object.keys(sync.last).forEach(function (k) { if (!docs[k]) docs[k] = { k: k, entries: [] }; });
     return docs;
   }
-  function schedulePush() { if (!sync.ready) return; clearTimeout(sync.timer); sync.timer = setTimeout(pushNow, 800); }
-  function pushNow() {
+  function schedulePush() {
     if (!sync.ready) return;
-    if (sync.busy) { sync.again = true; return; }
+    sync.pending = true; clearTimeout(sync.timer);
+    sync.timer = setTimeout(function () { sync.pending = false; pushNow(); }, 800);
+  }
+  function flushPush() { if (sync.pending) { clearTimeout(sync.timer); sync.pending = false; pushNow(); } }
+  function pushNow() {
+    if (!sync.ready || !sync.be) return false;
+    if (sync.busy) { sync.again = true; return true; }
     var docs = splitDocs(), todo = [];
     Object.keys(docs).forEach(function (k) { var s = JSON.stringify(docs[k]); if (s !== sync.last[k]) todo.push([k, s]); });
-    if (!todo.length) return;
-    sync.busy = true; syncStatus("クラウドに保存中…");
-    var i = 0;
+    if (!todo.length) return false;
+    if (offline()) { syncStatus(offText()); return true; }
+    var be = sync.be, i = 0;
+    sync.busy = true; syncStatus("同期中…");
     (function next() {
+      if (sync.be !== be) { sync.busy = false; return; }
       if (i >= todo.length) {
-        sync.busy = false; syncStatus("クラウドに保存済み（スマホとパソコンで同じデータを使えます）");
+        sync.busy = false; syncStatus(okText());
         if (sync.again) { sync.again = false; pushNow(); }
         return;
       }
       var k = todo[i][0], s = todo[i][1]; i++;
-      Promise.resolve().then(function () { return sync.db.doc(sync.base + "/" + k).set(JSON.parse(s)); })
-        .then(function () { sync.last[k] = s; next(); }, function () {
-          sync.busy = false; sync.again = false;
-          syncStatus("クラウドに保存できませんでした（この端末には保存済み）。");
+      Promise.resolve().then(function () { return be.set(k, JSON.parse(s)); })
+        .then(function () { sync.last[k] = s; next(); }, function (e) {
+          sync.busy = false; sync.again = false; syncStatus(errText(e));
         });
     })();
+    return true;
   }
-  function initSync() {
-    if (typeof claude === "undefined" || !claude || typeof claude.use !== "function") { syncStatus(localNote()); return; }
-    syncStatus("クラウドに接続中…（この端末には保存済み）");
-    var done = false;
-    var timer = setTimeout(function () { if (!done) syncStatus(localNote()); }, 10000);
-    Promise.all([claude.use("db"), claude.use("user"), claude.use("downloads")]).then(function (r) {
-      dl = r[2] || null;
-      var db = r[0], user = r[1];
-      if (!db || !user) throw new Error("no db");
-      return user.id().then(function (id) {
-        if (!id) throw new Error("no id");
-        sync.db = db; sync.base = "data/users/" + id;
-        return db.collection(sync.base).get();
-      });
-    }).then(function (snap) {
-      done = true; clearTimeout(timer);
-      var docs = (snap && snap.docs) || [];
-      if (!docs.length) {
-        if (snap && snap.metadata && snap.metadata.fromCache) { syncStatus("クラウドを確認できませんでした（この端末には保存済み）。"); return; }
-        sync.ready = true; syncStatus("クラウドに保存済み（スマホとパソコンで同じデータを使えます）");
-        if (state.entries.length || state.updatedAt) schedulePush();
+  function docsToState(list) {
+    var meta = null, entries = [], last = {};
+    list.forEach(function (x) {
+      if (!x || !x.v) return;
+      last[x.k] = JSON.stringify(x.v);
+      if (x.k === "meta") meta = x.v; else if (Array.isArray(x.v.entries)) entries = entries.concat(x.v.entries);
+    });
+    var st = meta ? normalize(copy({ accounts: meta.accounts, entries: entries, holdings: meta.holdings || [], seq: meta.seq, updatedAt: meta.updatedAt })) : null;
+    return { last: last, state: st };
+  }
+  function useRemote(r) { state = r; save(); resetForm(); renderAll(); }
+  var cfCb = null;
+  function askConflict(remote, cb) {
+    function info(s) { return "仕訳 " + s.entries.length + " 件・銘柄 " + s.holdings.length + " 件" + (s.updatedAt ? "（最終更新 " + new Date(s.updatedAt).toLocaleString("ja-JP") + "）" : ""); }
+    $("cfText").textContent = "クラウド：" + info(remote) + "\nこの端末：" + info(state) + "\n選ばなかった方のデータは消えます。心配なときは、先に「キャンセル」して「バックアップを保存」してください。";
+    cfCb = cb; openDlg($("cfDlg"));
+  }
+  function cfDone(choice) { var cb = cfCb; cfCb = null; closeDlg($("cfDlg")); if (cb) cb(choice); }
+  function startSync(be) {
+    sync.be = be; sync.ready = false; sync.last = {}; sync.starting = true;
+    if (offline()) { sync.starting = false; syncStatus(offText()); return; }
+    syncStatus("同期の確認中…");
+    be.getAll().then(function (list) {
+      if (sync.be !== be) return;
+      sync.starting = false;
+      var r = docsToState(list); sync.last = r.last;
+      var first = lsGet(SYNCID_KEY) !== be.id;
+      var localHas = state.entries.length > 0 || state.holdings.length > 0;
+      function done() { lsSet(SYNCID_KEY, be.id); sync.ready = true; syncStatus(okText()); renderAccounts(); }
+      if (!r.state) { done(); if (localHas || state.updatedAt) { state.updatedAt = state.updatedAt || Date.now(); pushNow(); } return; }
+      if (first && localHas && JSON.stringify(r.state.entries) !== JSON.stringify(state.entries)) {
+        askConflict(r.state, function (c) {
+          if (c === "remote") { useRemote(r.state); done(); }
+          else if (c === "local") { done(); state.updatedAt = Date.now(); save(); pushNow(); }
+          else { sync.be = null; syncStatus("同期を保留しました。ログインし直すと、もう一度選べます。"); }
+        });
         return;
       }
-      var meta = null, entries = [], last = {};
-      docs.forEach(function (d) {
-        var v = d.data ? d.data() : null; if (!v) return;
-        var k = v.k || d.id; last[k] = JSON.stringify(v);
-        if (k === "meta") meta = v; else if (Array.isArray(v.entries)) entries = entries.concat(v.entries);
+      if (r.state.updatedAt >= (state.updatedAt || 0)) { useRemote(r.state); done(); }
+      else { done(); pushNow(); }
+    }).catch(function (e) { if (sync.be !== be) return; sync.starting = false; syncStatus(errText(e)); });
+  }
+  function stopSync() { sync.be = null; sync.ready = false; sync.last = {}; clearTimeout(sync.timer); sync.pending = false; }
+  // つながったとき・アプリに戻ったときに、送信または最新の取り込み
+  function resume() {
+    if (!sync.be) return;
+    if (!sync.ready) { if (!sync.starting) startSync(sync.be); return; }
+    if (pushNow()) return;
+    pullIfNewer();
+  }
+  function pullIfNewer() {
+    var be = sync.be;
+    if (!be || !sync.ready || sync.busy || sync.pending || offline()) return;
+    be.getMeta().then(function (m) {
+      if (!m || !((m.updatedAt || 0) > (state.updatedAt || 0))) { if (sync.be === be && !sync.busy) syncStatus(okText()); return; }
+      return be.getAll().then(function (list) {
+        if (sync.be !== be || sync.busy || sync.pending) return;
+        var r = docsToState(list);
+        if (r.state) { sync.last = r.last; useRemote(r.state); syncStatus(okText()); toast("他の端末での変更を読み込みました。"); }
       });
-      sync.last = last; sync.ready = true;
-      var remote = meta ? normalize(copy({ accounts: meta.accounts, entries: entries, holdings: meta.holdings || [], seq: meta.seq, updatedAt: meta.updatedAt })) : null;
-      if (remote && remote.updatedAt >= (state.updatedAt || 0)) {
-        state = remote; save(); resetForm(); renderAll();
-        syncStatus("クラウドに保存済み（スマホとパソコンで同じデータを使えます）");
-      } else { schedulePush(); }
-    }).catch(function () { done = true; clearTimeout(timer); syncStatus(localNote()); });
+    }).catch(function (e) { if (sync.be === be) syncStatus(errText(e)); });
+  }
+
+  /* Firebase */
+  function parseCfg(text) {
+    var o = {}, re = /["']?(apiKey|authDomain|projectId|storageBucket|messagingSenderId|appId|measurementId)["']?\s*:\s*["']([^"']+)["']/g, m;
+    while ((m = re.exec(String(text || "")))) o[m[1]] = m[2];
+    return o.apiKey && o.authDomain && o.projectId && o.appId ? o : null;
+  }
+  function loadCfg() { var t = lsGet(CFG_KEY); if (!t) return null; try { return parseCfg(t); } catch (e) { return null; } }
+  function readHashCfg() {
+    var h = location.hash || "";
+    if (h.indexOf("#cfg=") !== 0) return false;
+    var cfg = null;
+    try { cfg = parseCfg(decodeURIComponent(escape(atob(h.slice(5).replace(/-/g, "+").replace(/_/g, "/"))))); } catch (e) {}
+    try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+    if (!cfg) return false;
+    lsSet(CFG_KEY, JSON.stringify(cfg));
+    return true;
+  }
+  function cfgLink() {
+    var b = btoa(unescape(encodeURIComponent(JSON.stringify(fb.cfg)))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    return location.origin + location.pathname + "#cfg=" + b;
+  }
+  function loadScript(src) {
+    return new Promise(function (res, rej) {
+      var s = document.createElement("script"); s.src = src; s.async = false;
+      s.onload = res; s.onerror = rej; document.head.appendChild(s);
+    });
+  }
+  function fbBackend(user) {
+    var col = fb.fs.collection("users").doc(user.uid).collection("docs");
+    return {
+      id: "fb:" + fb.cfg.projectId + ":" + user.uid, label: "Firebase",
+      getAll: function () { return col.get().then(function (s) { return s.docs.map(function (d) { return { k: d.id, v: d.data() }; }); }); },
+      getMeta: function () { return col.doc("meta").get().then(function (s) { return s.exists ? s.data() : null; }); },
+      set: function (k, v) { return col.doc(k).set(v); }
+    };
+  }
+  function startFirebase(cfg) {
+    fb.cfg = cfg; renderFb();
+    syncStatus(offline() ? offText() : "同期の準備中…");
+    var b = "https://www.gstatic.com/firebasejs/" + FB_VER + "/firebase-";
+    loadScript(b + "app-compat.js").then(function () { return Promise.all([loadScript(b + "auth-compat.js"), loadScript(b + "firestore-compat.js")]); }).then(function () {
+      if (!firebase.apps.length) firebase.initializeApp(cfg);
+      fb.auth = firebase.auth(); fb.fs = firebase.firestore();
+      fb.auth.getRedirectResult().catch(function (e) { $("fbErr").textContent = errText(e); });
+      fb.auth.onAuthStateChanged(function (u) {
+        fb.user = u; renderFb();
+        if (u) startSync(fbBackend(u));
+        else { stopSync(); syncStatus("ログインすると、Android と iPhone で同じデータを使えます（入力はこの端末に保存されています）。"); }
+      });
+    }).catch(function () {
+      fb.failed = true; renderFb();
+      syncStatus(offline() ? offText() + "（同期の仕組みは、つながったときに読み込みます）" : "同期の仕組みを読み込めませんでした。入力はこの端末に保存されています。");
+    });
+  }
+  function renderFb() {
+    var has = !!fb.cfg, inn = !!fb.user;
+    $("fbSetup").hidden = has;
+    $("fbLogin").hidden = !has || inn || fb.failed;
+    $("fbOn").hidden = !inn;
+    $("fbLinkBox").hidden = !has;
+    $("fbClearWrap").hidden = !has;
+    $("fbRetry").hidden = !fb.failed;
+    if (inn) $("fbWho").textContent = fb.user.email || fb.user.displayName || "ログイン中";
+    if (has) $("fbLink").value = cfgLink();
+    $("fbShare").hidden = !navigator.share;
+  }
+  function fbLogin(kind) {
+    var em = $("fbEmail").value.trim(), pw = $("fbPass").value;
+    $("fbErr").textContent = "";
+    if (!fb.auth) { $("fbErr").textContent = "同期の準備ができていません。インターネットにつないでからお試しください。"; return; }
+    var p;
+    if (kind === "google") {
+      var prov = new firebase.auth.GoogleAuthProvider();
+      p = fb.auth.signInWithPopup(prov).catch(function (e) {
+        if (e && (e.code === "auth/popup-blocked" || e.code === "auth/operation-not-supported-in-this-environment")) return fb.auth.signInWithRedirect(prov);
+        throw e;
+      });
+    } else if (kind === "reset") {
+      if (!em) { $("fbErr").textContent = "メールアドレスを入力してから押してください。"; return; }
+      p = fb.auth.sendPasswordResetEmail(em).then(function () { toast("パスワード再設定のメールを送りました。"); });
+    } else {
+      if (!em || !pw) { $("fbErr").textContent = "メールアドレスとパスワードを入力してください。"; return; }
+      p = kind === "up" ? fb.auth.createUserWithEmailAndPassword(em, pw) : fb.auth.signInWithEmailAndPassword(em, pw);
+    }
+    p.then(function () { $("fbPass").value = ""; }, function (e) { $("fbErr").textContent = errText(e); });
+  }
+
+  /* Claude 上で開いたとき */
+  function claudeBackend(db, id) {
+    var base = "data/users/" + id;
+    return {
+      id: "claude:" + id, label: "クラウド",
+      getAll: function () { return db.collection(base).get().then(function (s) {
+        if (!s.docs.length && s.metadata && s.metadata.fromCache) throw { code: "unavailable" };
+        return s.docs.map(function (d) { var v = copy(d.data()); return { k: v.k || d.id, v: v }; });
+      }); },
+      getMeta: function () { return db.doc(base + "/meta").get().then(function (s) { return s.exists ? s.data() : null; }); },
+      set: function (k, v) { return db.doc(base + "/" + k).set(v); }
+    };
+  }
+  function initSync() {
+    var fromLink = readHashCfg();
+    var cfg = loadCfg();
+    if (cfg) { startFirebase(cfg); if (fromLink) toast("同期の設定を読み込みました。ログインしてください。"); }
+    else { renderFb(); syncStatus(localNote()); }
+    if (typeof claude === "undefined" || !claude || typeof claude.use !== "function") return;
+    Promise.all([claude.use("db"), claude.use("user"), claude.use("downloads")]).then(function (r) {
+      dl = r[2] || null;
+      if (cfg || !r[0] || !r[1]) return;
+      return r[1].id().then(function (id) { if (id) startSync(claudeBackend(r[0], id)); });
+    }).catch(function () {});
   }
 
   /* ---------- ledger ---------- */
@@ -850,7 +1087,7 @@
     });
     fillSelect($("mAcc"), manualAccounts(["asset", "liability"], true), { grouped: true });
     $("saveNote").textContent = sync.ready
-      ? "データはクラウド（あなただけが見られる領域）とこの端末に自動保存されます。念のため、ときどきバックアップも保存してください。"
+      ? "データは " + sync.be.label + "（あなただけが見られる領域）とこの端末に自動保存されます。念のため、ときどきバックアップも保存してください。"
       : canSave
         ? (IOS ? "データはこの Safari に自動保存されます。Safari は7日間開かなかったサイトのデータを消すことがあるため、ホーム画面に追加して使い、定期的にバックアップを保存してください。"
                : "データはこのブラウザに自動保存されます。別の端末やブラウザとは共有されないので、定期的にバックアップを保存してください。")
@@ -1465,6 +1702,42 @@
 
   document.addEventListener("focusin", function (ev) { if (/^(INPUT|SELECT|TEXTAREA)$/.test(ev.target.tagName) && ev.target.type !== "file" && ev.target.type !== "checkbox") document.body.classList.add("kb"); });
   document.addEventListener("focusout", function () { setTimeout(function () { var a = document.activeElement; if (!a || !/^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName)) document.body.classList.remove("kb"); }, 50); });
+
+  $("fbSave").addEventListener("click", function () {
+    var raw = $("fbCfg").value, cfg = parseCfg(raw), mm = /#cfg=([A-Za-z0-9_\-]+)/.exec(raw);
+    if (!cfg && mm) { try { cfg = parseCfg(decodeURIComponent(escape(atob(mm[1].replace(/-/g, "+").replace(/_/g, "/"))))); } catch (e) {} }
+    if (!cfg) { $("fbErr").textContent = "設定を読み取れませんでした。Firebase に表示された firebaseConfig の { } の部分をそのまま貼り付けてください。"; return; }
+    lsSet(CFG_KEY, JSON.stringify(cfg)); location.reload();
+  });
+  $("fbRulesCopy").addEventListener("click", function () {
+    var t = $("fbRules").textContent;
+    Promise.resolve().then(function () { return navigator.clipboard.writeText(t); }).then(function () { toast("ルールをコピーしました。"); }, function () { toast("コピーできませんでした。長押しして選択してください。"); });
+  });
+  $("fbIn").addEventListener("click", function () { fbLogin("in"); });
+  $("fbUp").addEventListener("click", function () { fbLogin("up"); });
+  $("fbGoogle").addEventListener("click", function () { fbLogin("google"); });
+  $("fbReset").addEventListener("click", function () { fbLogin("reset"); });
+  $("fbOut").addEventListener("click", function () { flushPush(); if (fb.auth) fb.auth.signOut(); });
+  $("fbNow").addEventListener("click", function () { if (offline()) { toast("オフラインです。つながったら自動で同期します。"); return; } flushPush(); resume(); toast("同期しています…"); });
+  $("fbRetryBtn").addEventListener("click", function () { location.reload(); });
+  $("fbCopy").addEventListener("click", function () {
+    var t = $("fbLink").value;
+    Promise.resolve().then(function () { return navigator.clipboard.writeText(t); }).then(function () { toast("設定リンクをコピーしました。"); }, function () { $("fbLink").select(); toast("リンクを長押ししてコピーしてください。"); });
+  });
+  $("fbShare").addEventListener("click", function () { navigator.share({ title: "資産管理の同期設定", url: $("fbLink").value }).catch(function () {}); });
+  $("fbClearWrap").appendChild(confirmBtn("この端末の同期設定を消す", function () { flushPush(); lsSet(CFG_KEY, null); lsSet(SYNCID_KEY, null); var go = function () { location.reload(); }; if (fb.auth) fb.auth.signOut().then(go, go); else go(); }));
+  $("cfRemote").addEventListener("click", function () { cfDone("remote"); });
+  $("cfLocal").addEventListener("click", function () { cfDone("local"); });
+  $("cfNo").addEventListener("click", function () { cfDone("cancel"); });
+  $("cfDlg").addEventListener("cancel", function (ev) { ev.preventDefault(); cfDone("cancel"); });
+  window.addEventListener("online", function () { if (fb.failed) { location.reload(); return; } resume(); if (!sync.be) syncStatus(localNote()); });
+  window.addEventListener("offline", function () { syncStatus(sync.be ? offText() : localNote()); });
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") resume(); else flushPush(); });
+  window.addEventListener("pagehide", flushPush);
+  try {
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost") && window.self === window.top)
+      navigator.serviceWorker.register("sw.js").catch(function () {});
+  } catch (e) {}
 
   /* ---------- init ---------- */
   load();
