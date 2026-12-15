@@ -1,0 +1,1479 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f4ef">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="資産管理">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>複式簿記の資産管理（Safari版）</title>
+<meta name="claude:search" content="iPhone・iPad の Safari 向けの、複式簿記で家計と資産を管理する家計簿アプリ。ホーム画面に追加してアプリのように使える。支出・収入・振替を借方と貸方で記録し、銀行口座、クレジットカード、証券口座と保有銘柄を登録して残高と評価額を管理する。月次・年次の収支集計、科目別の内訳、貸借対照表、損益計算書、残高試算表を表示する。銀行明細CSVの取り込みとバックアップにも対応。">
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f6f4ef; --card: #fff; --ink: #2b2a27; --sub: #77736b; --line: #e6e2d9;
+    --income: #2f8f6b; --expense: #d2603f; --accent: #2f5d8f; --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.6; overflow-x: hidden; overflow-x: clip;
+    font-family: "Hiragino Sans", "Yu Gothic UI", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP", system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: calc(16px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 80px max(16px, env(safe-area-inset-left)); }
+  header { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+  h1 { font-size: 22px; margin: 0; letter-spacing: .04em; }
+  h2 { font-size: 16px; margin: 0 0 12px; }
+  h3 { font-size: 14px; margin: 16px 0 6px; color: var(--sub); }
+  .hint { color: var(--sub); font-size: 13px; margin: 4px 0 0; }
+  .sync { font-size: 12px; color: var(--sub); margin: 2px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; margin-bottom: 16px; }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 16px; }
+  .tabs button { padding: 9px 16px; border-radius: 99px; border: 1px solid var(--line); background: #fff; color: var(--sub); cursor: pointer; font: inherit; font-weight: 600; }
+  .tabs button.on { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .tabs .s { display: none; }
+  .mnav { display: flex; gap: 6px; align-items: center; }
+  .mnav input { width: 160px; }
+  .nb { width: 42px; height: 42px; flex: none; border-radius: 10px; border: 1px solid var(--line); background: #fff; color: var(--ink); font-size: 18px; cursor: pointer; }
+  .cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .sum { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+  .sum .label { font-size: 12px; color: var(--sub); }
+  .sum .value { font-size: 21px; font-weight: 700; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+  .sum.dark { background: var(--ink); border-color: var(--ink); }
+  .sum.dark .label { color: #cfcac0; } .sum.dark .value { color: #fff; }
+  .pos { color: var(--income); } .neg { color: var(--expense); }
+  label { display: block; font-size: 13px; color: var(--sub); margin-bottom: 4px; }
+  input, select, button { font: inherit; }
+  input[type=text], input[type=number], input[type=date], input[type=month], select {
+    width: 100%; padding: 9px 11px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); min-height: 42px; }
+  input:focus, select:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .full { grid-column: 1 / -1; }
+  .modes { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+  .modes button, .seg button { padding: 10px; border-radius: 10px; border: 2px solid var(--line); background: #fff; color: var(--sub); font-weight: 700; cursor: pointer; }
+  .modes button.on, .seg button.on { border-color: var(--accent); background: #eaf0f7; color: var(--accent); }
+  .seg { display: inline-grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .seg button { padding: 8px 18px; }
+  .btn { padding: 10px 18px; border: none; border-radius: 10px; background: var(--accent); color: #fff; font-weight: 700; cursor: pointer; min-height: 42px; }
+  .btn.ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); font-weight: 500; }
+  .mini { padding: 5px 10px; border-radius: 8px; border: 1px solid var(--line); background: #fff; color: var(--ink); font-size: 12px; cursor: pointer; white-space: nowrap; }
+  .mini.danger { color: var(--expense); }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; align-items: center; }
+  .error { color: var(--expense); font-size: 13px; min-height: 20px; margin: 8px 0 0; }
+  .preview { background: #f3efe7; border-radius: 10px; padding: 10px 12px; font-size: 14px; margin-top: 12px; font-variant-numeric: tabular-nums; }
+  .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; font-size: 12px; color: var(--sub); font-weight: 600; padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; background: #fff; }
+  td { padding: 8px; border-bottom: 1px solid var(--line); vertical-align: middle; background: #fff; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.total td { font-weight: 700; border-top: 2px solid var(--ink); border-bottom: none; }
+  tr.subt td { font-weight: 700; background: #faf8f4; }
+  tr.group td { background: #f3efe7; font-size: 12px; font-weight: 700; color: var(--sub); }
+  tr.dim td { color: #b9b4aa; }
+  .sticky th:first-child, .sticky td:first-child { position: sticky; left: 0; z-index: 1; white-space: nowrap; box-shadow: 1px 0 0 var(--line); }
+  td select, td input[type=number] { padding: 5px 8px; font-size: 13px; min-width: 100px; min-height: 34px; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 7px; border-radius: 99px; background: #eaf0f7; color: var(--accent); margin-left: 4px; white-space: nowrap; }
+  .accops { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+  .accops:empty { display: none; }
+  .det { display: block; font-size: 12px; color: var(--sub); }
+  .empty { text-align: center; color: var(--sub); padding: 20px 0; font-size: 14px; }
+  .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+  .ok { color: var(--income); font-weight: 700; } .ng { color: var(--expense); font-weight: 700; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+  .ynav { display: flex; gap: 6px; align-items: center; font-weight: 700; }
+  dialog { border: none; border-radius: var(--radius); padding: 22px; width: min(480px, 94vw); max-height: 90vh; overflow: auto; color: var(--ink); }
+  dialog::backdrop { background: rgba(0,0,0,.4); }
+  #toast { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 10px 18px; border-radius: 99px; font-size: 14px; opacity: 0; transition: opacity .2s; pointer-events: none; max-width: 90vw; z-index: 50; }
+  #toast.show { opacity: 1; }
+  @media (max-width: 720px) {
+    .wrap { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
+    header { align-items: stretch; }
+    header > div { width: 100%; }
+    .mnav input { flex: 1; width: auto; }
+    h1 { font-size: 19px; }
+    .card { padding: 14px; }
+    .cards { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .grid, .grid3, .two { grid-template-columns: minmax(0, 1fr); }
+    .modes { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    input[type=text], input[type=number], input[type=date], input[type=month], select { font-size: 16px; min-height: 44px; }
+    .btn { min-height: 44px; }
+    .mini { padding: 8px 12px; font-size: 13px; }
+    .nb { width: 44px; height: 44px; }
+    .tabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; margin: 0; background: #fff; border-top: 1px solid var(--line);
+      display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 2px;
+      padding: 6px max(4px, env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(4px, env(safe-area-inset-left)); }
+    .tabs button { border: none; border-radius: 10px; padding: 10px 0; font-size: 12px; min-height: 44px; }
+    .tabs .l { display: none; } .tabs .s { display: inline; }
+    #toast { bottom: calc(84px + env(safe-area-inset-bottom)); }
+    .sum .value { font-size: 18px; }
+  }
+  button, label, select, input[type=file] { touch-action: manipulation; }
+  input[type=date], input[type=month] { -webkit-appearance: none; appearance: none; display: block; text-align: left; line-height: 1.3; }
+  input::-webkit-date-and-time-value { text-align: left; min-height: 1.3em; }
+  select { -webkit-appearance: none; appearance: none; padding-right: 30px;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2377736b' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 11px center; }
+  input[type=checkbox] { width: 20px; height: 20px; }
+  dialog.fb { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 60; margin: 0; box-shadow: 0 0 0 100vmax rgba(0,0,0,.4); }
+  @media (pointer: coarse) {
+    input[type=text], input[type=number], input[type=date], input[type=month], select, td select, td input[type=number] { font-size: 16px; }
+  }
+  @media (max-width: 720px) { body.kb .tabs { display: none; } }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>複式簿記の資産管理 <span class="tag">Safari版</span></h1>
+      <p class="hint">すべての取引を「借方／貸方」で記録し、口座残高と有価証券をまとめて管理します。</p>
+      <p class="sync" id="sync"></p>
+    </div>
+    <div>
+      <label for="month">表示する月</label>
+      <div class="mnav">
+        <button type="button" class="nb" id="mPrev" aria-label="前の月">‹</button>
+        <input type="month" id="month">
+        <button type="button" class="nb" id="mNext" aria-label="次の月">›</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button type="button" data-tab="home" class="on"><span class="l">月間サマリー</span><span class="s">ホーム</span></button>
+    <button type="button" data-tab="journal"><span class="l">仕訳入力</span><span class="s">入力</span></button>
+    <button type="button" data-tab="accounts"><span class="l">口座・残高</span><span class="s">口座</span></button>
+    <button type="button" data-tab="sec"><span class="l">有価証券</span><span class="s">証券</span></button>
+    <button type="button" data-tab="agg"><span class="l">月次・年次集計</span><span class="s">集計</span></button>
+    <button type="button" data-tab="report"><span class="l">帳票</span><span class="s">帳票</span></button>
+  </nav>
+
+  <!-- 月間サマリー -->
+  <section id="tab-home">
+    <div class="cards">
+      <div class="sum"><div class="label">月間の収入（投資損益を除く）</div><div class="value pos" id="cIncome"></div></div>
+      <div class="sum"><div class="label">月間の支出</div><div class="value neg" id="cExpense"></div></div>
+      <div class="sum"><div class="label">月間の投資損益（評価・売却）</div><div class="value" id="cInv"></div></div>
+      <div class="sum dark"><div class="label">月末の純資産（資産 − 負債）</div><div class="value" id="cNet"></div></div>
+    </div>
+    <div class="card">
+      <h2>月末時点の残高</h2>
+      <div class="scroll"><table id="homeBal"></table></div>
+    </div>
+    <div class="card">
+      <h2>直近6か月の推移</h2>
+      <div class="scroll"><table id="homeTrend" class="sticky"></table></div>
+    </div>
+  </section>
+
+  <!-- 仕訳入力 -->
+  <section id="tab-journal" hidden>
+    <div class="card">
+      <h2 id="formTitle">取引を入力</h2>
+      <form id="form" novalidate>
+        <div class="modes" id="modes">
+          <button type="button" data-mode="expense" class="on">支出</button>
+          <button type="button" data-mode="income">収入</button>
+          <button type="button" data-mode="transfer">振替・返済</button>
+          <button type="button" data-mode="free">自由仕訳</button>
+        </div>
+        <div class="grid" style="margin-top:12px">
+          <div><label for="fDate">日付</label><input type="date" id="fDate"></div>
+          <div><label for="fAmount">金額（円）</label><input type="number" id="fAmount" min="1" step="1" inputmode="numeric" placeholder="例：1200"></div>
+          <div><label for="fDr" id="fDrL"></label><select id="fDr"></select></div>
+          <div><label for="fCr" id="fCrL"></label><select id="fCr"></select></div>
+          <div class="full"><label for="fMemo">摘要（任意）</label><input type="text" id="fMemo" maxlength="60" placeholder="例：スーパーで買い物"></div>
+        </div>
+        <div class="preview" id="fPreview"></div>
+        <p class="error" id="fError" role="alert"></p>
+        <div class="actions">
+          <button class="btn" type="submit" id="fSubmit">仕訳を追加</button>
+          <button class="btn ghost" type="button" id="fCancel" hidden>編集をやめる</button>
+        </div>
+      </form>
+    </div>
+    <div class="card">
+      <h2>仕訳帳（<span class="mLabel"></span>）</h2>
+      <div class="scroll"><table id="journal"></table></div>
+      <div class="empty" id="journalEmpty">この月の仕訳はまだありません。</div>
+    </div>
+  </section>
+
+  <!-- 口座・残高 -->
+  <section id="tab-accounts" hidden>
+    <div class="card">
+      <h2>口座と勘定科目</h2>
+      <p class="hint">銀行口座・クレジットカード・証券口座を種類ごとに登録できます。「残高を入力」で実際の残高を入れると、帳簿との差額を自動で仕訳します。</p>
+      <div class="actions" id="addBtns">
+        <button class="btn" type="button" data-kind="bank">＋ 銀行口座</button>
+        <button class="btn" type="button" data-kind="card">＋ クレジットカード</button>
+        <button class="btn" type="button" data-kind="sec">＋ 証券口座</button>
+        <button class="btn ghost" type="button" data-kind="cash">＋ 現金・その他</button>
+        <button class="btn ghost" type="button" data-kind="expense">＋ 収入・支出の科目</button>
+      </div>
+      <div class="scroll" style="margin-top:14px"><table id="accTable"></table></div>
+    </div>
+
+    <div class="card">
+      <h2>銀行・カードの明細CSVを取り込む</h2>
+      <p class="hint">ネットバンキングやカード会社からダウンロードした明細（CSV）を読み込み、仕訳に変換します。取り込んだ明細は「未分類」になるので、仕訳帳で分類を選んでください。</p>
+      <div class="actions"><input type="file" id="csvFile" accept=".csv,text/csv,text/comma-separated-values,application/vnd.ms-excel"></div>
+      <div id="csvMap" hidden>
+        <div class="grid3" style="margin-top:12px">
+          <div><label for="mAcc">取り込み先の口座</label><select id="mAcc"></select></div>
+          <div><label for="mDate">日付の列</label><select id="mDate"></select></div>
+          <div><label for="mDesc">摘要の列</label><select id="mDesc"></select></div>
+          <div><label for="mOut">出金（利用）の列</label><select id="mOut"></select></div>
+          <div><label for="mIn">入金（返金）の列</label><select id="mIn"></select></div>
+          <div style="align-self:end"><label style="display:flex;gap:6px;align-items:center;color:var(--ink)"><input type="checkbox" id="mHead" checked> 1行目は見出し</label></div>
+        </div>
+        <p class="hint">入金と出金が1つの列（マイナスが出金）の場合は、両方に同じ列を選んでください。</p>
+        <div class="scroll" style="margin-top:10px"><table id="csvPreview"></table></div>
+        <div class="actions"><button class="btn" type="button" id="csvImport">この内容で取り込む</button></div>
+      </div>
+      <p class="error" id="csvError" role="alert"></p>
+    </div>
+
+    <div class="card">
+      <h2>データの保存と復元</h2>
+      <p class="hint" id="saveNote"></p>
+      <div class="actions">
+        <button class="btn ghost" type="button" id="exJson">バックアップを保存</button>
+        <label class="btn ghost" style="margin:0;color:var(--ink);font-size:inherit;cursor:pointer;display:inline-flex;align-items:center">バックアップを読み込む<input type="file" id="imJson" accept=".json,application/json" hidden></label>
+        <button class="btn ghost" type="button" id="exCsv">仕訳帳をCSVで保存</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 有価証券 -->
+  <section id="tab-sec" hidden>
+    <div class="cards" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+      <div class="sum"><div class="label">評価額の合計</div><div class="value" id="sVal"></div></div>
+      <div class="sum"><div class="label">取得額の合計</div><div class="value" id="sCost"></div></div>
+      <div class="sum"><div class="label">含み損益</div><div class="value" id="sPL"></div></div>
+    </div>
+    <div class="card">
+      <h2>保有している有価証券</h2>
+      <p class="hint">現在値を更新すると、評価額の増減が自動で仕訳され、各証券口座の残高に反映されます。</p>
+      <div class="scroll" style="margin-top:10px"><table id="secTable"></table></div>
+      <div class="empty" id="secEmpty">保有銘柄はまだ登録されていません。</div>
+    </div>
+    <div class="two">
+      <div class="card"><h2>証券口座ごと</h2><div class="scroll"><table id="secByAcc"></table></div></div>
+      <div class="card"><h2>種類ごと</h2><div class="scroll"><table id="secByCls"></table></div></div>
+    </div>
+    <div class="card">
+      <h2>銘柄を追加（購入・保有分の登録）</h2>
+      <div class="grid3">
+        <div><label for="hName">銘柄名</label><input type="text" id="hName" maxlength="40" placeholder="例：全世界株式インデックス"></div>
+        <div><label for="hCode">コード（任意）</label><input type="text" id="hCode" maxlength="12" placeholder="例：7203"></div>
+        <div><label for="hCls">種類（選ぶか入力）</label><input type="text" id="hCls" maxlength="20" list="clsList" placeholder="例：投資信託"></div>
+        <div><label for="hAcc">証券口座</label><select id="hAcc"></select></div>
+        <div><label for="hQty">数量（株・口）</label><input type="number" id="hQty" min="0" step="any" inputmode="decimal"></div>
+        <div><label for="hCost">取得単価（円）</label><input type="number" id="hCost" min="0" step="any" inputmode="decimal"></div>
+        <div><label for="hDate">取得日</label><input type="date" id="hDate"></div>
+        <div class="full" style="grid-column:span 2"><label for="hFrom">支払元</label><select id="hFrom"></select></div>
+      </div>
+      <datalist id="clsList"></datalist>
+      <p class="error" id="hError" role="alert"></p>
+      <div class="actions">
+        <button class="btn" type="button" id="hAdd">銘柄を追加</button>
+        <button class="btn ghost" type="button" id="hNewAcc">＋ 証券口座を登録</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 月次・年次集計 -->
+  <section id="tab-agg" hidden>
+    <div class="card">
+      <div class="toolbar">
+        <div class="seg" id="aggSeg"><button type="button" data-v="month" class="on">月次</button><button type="button" data-v="year">年次</button></div>
+        <div class="ynav" id="aggYnav">
+          <button type="button" class="nb" id="yPrev" aria-label="前の年">‹</button>
+          <span id="yLabel"></span>
+          <button type="button" class="nb" id="yNext" aria-label="次の年">›</button>
+        </div>
+        <button type="button" class="btn ghost" id="aggCsv">集計をCSVで保存</button>
+      </div>
+      <div class="cards" style="margin:14px 0 0">
+        <div class="sum"><div class="label" id="aIncL">収入</div><div class="value pos" id="aInc"></div></div>
+        <div class="sum"><div class="label" id="aExpL">支出</div><div class="value neg" id="aExp"></div></div>
+        <div class="sum"><div class="label">収支（貯蓄率）</div><div class="value" id="aBal"></div></div>
+        <div class="sum dark"><div class="label" id="aNetL">期末の純資産</div><div class="value" id="aNet"></div></div>
+      </div>
+    </div>
+    <div class="card"><h2 id="aggT1">収支の推移</h2><div class="scroll"><table id="agg1" class="sticky"></table></div></div>
+    <div class="card"><h2>支出の内訳（科目別）</h2><div class="scroll"><table id="agg2" class="sticky"></table></div></div>
+    <div class="card"><h2>収入の内訳（科目別）</h2><div class="scroll"><table id="agg3" class="sticky"></table></div></div>
+    <div class="card"><h2>資産・負債の推移（期末残高）</h2><div class="scroll"><table id="agg4" class="sticky"></table></div></div>
+  </section>
+
+  <!-- 帳票 -->
+  <section id="tab-report" hidden>
+    <div class="card">
+      <div class="seg" id="repSeg"><button type="button" data-v="month" class="on">月次</button><button type="button" data-v="year">年次</button></div>
+    </div>
+    <div class="card">
+      <h2>貸借対照表（<span id="bsLabel"></span>）</h2>
+      <div class="two">
+        <div class="scroll"><table id="bsL"></table></div>
+        <div class="scroll"><table id="bsR"></table></div>
+      </div>
+      <p class="hint" id="bsCheck"></p>
+    </div>
+    <div class="card">
+      <h2>損益計算書（<span id="plLabel"></span>）</h2>
+      <div class="scroll"><table id="pl"></table></div>
+    </div>
+    <div class="card">
+      <h2>残高試算表（<span id="tbLabel"></span>）</h2>
+      <div class="scroll"><table id="tb"></table></div>
+      <p class="hint" id="tbCheck"></p>
+    </div>
+  </section>
+</div>
+
+<dialog id="balDlg">
+  <h2 id="bTitle"></h2>
+  <p class="hint" id="bBook"></p>
+  <div class="grid" style="margin-top:12px">
+    <div><label for="bActual">実際の残高（円）</label><input type="number" id="bActual" step="1" inputmode="numeric"></div>
+    <div><label for="bDate">日付</label><input type="date" id="bDate"></div>
+    <div class="full"><label for="bKind">差額の扱い</label>
+      <select id="bKind">
+        <option value="open">開始残高として登録する（使い始めの残高）</option>
+        <option value="adjust">差額を調整する（雑収入／使途不明金）</option>
+      </select></div>
+  </div>
+  <p class="error" id="bError" role="alert"></p>
+  <div class="actions"><button class="btn" type="button" id="bOk">残高を反映</button><button class="btn ghost" type="button" id="bNo">キャンセル</button></div>
+</dialog>
+
+<dialog id="sellDlg">
+  <h2 id="sTitle"></h2>
+  <div class="grid" style="margin-top:12px">
+    <div><label for="sQty">売却する数量</label><input type="number" id="sQty" min="0" step="any" inputmode="decimal"></div>
+    <div><label for="sAmt">受取金額の合計（円）</label><input type="number" id="sAmt" min="0" step="1" inputmode="numeric"></div>
+    <div><label for="sDate">売却日</label><input type="date" id="sDate"></div>
+    <div><label for="sTo">入金先</label><select id="sTo"></select></div>
+  </div>
+  <p class="hint">受取金額は手数料・税金を引いた後の金額を入れてください。</p>
+  <p class="error" id="sError" role="alert"></p>
+  <div class="actions"><button class="btn" type="button" id="sOk">売却を記録</button><button class="btn ghost" type="button" id="sNo">キャンセル</button></div>
+</dialog>
+
+<dialog id="buyDlg">
+  <h2 id="uTitle"></h2>
+  <div class="grid" style="margin-top:12px">
+    <div><label for="uQty">買い増す数量</label><input type="number" id="uQty" min="0" step="any" inputmode="decimal"></div>
+    <div><label for="uPrice">取得単価（円）</label><input type="number" id="uPrice" min="0" step="any" inputmode="decimal"></div>
+    <div><label for="uDate">購入日</label><input type="date" id="uDate"></div>
+    <div><label for="uFrom">支払元</label><select id="uFrom"></select></div>
+  </div>
+  <p class="hint">取得単価は平均単価で再計算されます。</p>
+  <p class="error" id="uError" role="alert"></p>
+  <div class="actions"><button class="btn" type="button" id="uOk">買い増しを記録</button><button class="btn ghost" type="button" id="uNo">キャンセル</button></div>
+</dialog>
+
+<dialog id="accDlg">
+  <h2 id="acTitle"></h2>
+  <div class="grid" style="margin-top:12px">
+    <div class="full"><label for="acKind">種類</label><select id="acKind"></select></div>
+    <div class="full"><label for="acName">名称</label><input type="text" id="acName" maxlength="30"></div>
+    <div data-k="bank card sec cash oasset loan oliab"><label for="acInst" id="acInstL"></label><input type="text" id="acInst" maxlength="30"></div>
+    <div data-k="bank"><label for="acDep">預金の種類</label><select id="acDep"></select></div>
+    <div data-k="card"><label for="acBrand">国際ブランド（選ぶか入力）</label><input type="text" id="acBrand" maxlength="20" list="brandList"></div>
+    <div data-k="card"><label for="acClose">締め日</label><select id="acClose"></select></div>
+    <div data-k="card"><label for="acPay">支払日（翌月）</label><select id="acPay"></select></div>
+    <div data-k="card"><label for="acPayAcc">引き落とし口座</label><select id="acPayAcc"></select></div>
+    <div data-k="sec"><label for="acSecType">口座区分</label><select id="acSecType"></select></div>
+    <div data-k="open"><label for="acOpen" id="acOpenL">現在の残高（任意・円）</label><input type="number" id="acOpen" step="1" inputmode="numeric"></div>
+    <div data-k="open"><label for="acOpenDate">残高の日付</label><input type="date" id="acOpenDate"></div>
+  </div>
+  <datalist id="brandList"><option value="VISA"><option value="Mastercard"><option value="JCB"><option value="American Express"><option value="Diners Club"></datalist>
+  <p class="error" id="acError" role="alert"></p>
+  <div class="actions"><button class="btn" type="button" id="acOk">保存</button><button class="btn ghost" type="button" id="acNo">キャンセル</button><span style="flex:1"></span><span id="acDel"></span></div>
+</dialog>
+
+<div id="toast" role="status"></div>
+
+<script>
+(function () {
+  "use strict";
+  var KEY = "shisan-kanri-v1";
+  var TYPES = { asset: "資産", liability: "負債", equity: "純資産", income: "収益", expense: "費用" };
+  var KINDS = {
+    bank:    { type: "asset", label: "銀行口座（預金）", inst: "銀行名" },
+    cash:    { type: "asset", label: "現金・電子マネー", inst: "メモ（任意）" },
+    sec:     { type: "asset", label: "証券口座（有価証券）", inst: "証券会社" },
+    oasset:  { type: "asset", label: "その他の資産", inst: "メモ（任意）" },
+    card:    { type: "liability", label: "クレジットカード", inst: "カード会社" },
+    loan:    { type: "liability", label: "ローン・借入", inst: "借入先" },
+    oliab:   { type: "liability", label: "その他の負債", inst: "メモ（任意）" },
+    equity:  { type: "equity", label: "純資産" },
+    income:  { type: "income", label: "収益（収入の種類）" },
+    expense: { type: "expense", label: "費用（支出の種類）" }
+  };
+  var KIND_ORDER = ["bank", "cash", "sec", "oasset", "card", "loan", "oliab", "equity", "income", "expense"];
+  var DEP_TYPES = ["普通預金", "定期預金", "貯蓄預金", "当座預金", "外貨預金", "その他"];
+  var SEC_TYPES = ["特定口座", "一般口座", "NISA（成長投資枠）", "NISA（つみたて投資枠）", "旧NISA", "iDeCo", "その他"];
+  var CLS_PRESET = ["国内株式", "米国株式", "外国株式", "投資信託", "ETF", "REIT", "債券", "その他"];
+  var DEFAULTS = [
+    { id: "cash", name: "現金", type: "asset", kind: "cash" },
+    { id: "bank", name: "普通預金", type: "asset", kind: "bank", dep: "普通預金" },
+    { id: "sec", name: "有価証券", type: "asset", kind: "sec", sys: true },
+    { id: "card", name: "クレジットカード", type: "liability", kind: "card" },
+    { id: "open", name: "開始残高", type: "equity", sys: true },
+    { id: "salary", name: "給料", type: "income" },
+    { id: "bonus", name: "ボーナス", type: "income" },
+    { id: "div", name: "配当・利息", type: "income" },
+    { id: "misc", name: "雑収入", type: "income", sys: true },
+    { id: "uinc", name: "未分類の収入", type: "income", sys: true },
+    { id: "evalpl", name: "有価証券評価損益", type: "income", sys: true, inv: true },
+    { id: "salepl", name: "有価証券売却損益", type: "income", sys: true, inv: true },
+    { id: "food", name: "食費", type: "expense" },
+    { id: "daily", name: "日用品", type: "expense" },
+    { id: "house", name: "住居費", type: "expense" },
+    { id: "util", name: "水道・光熱費", type: "expense" },
+    { id: "tel", name: "通信費", type: "expense" },
+    { id: "trans", name: "交通費", type: "expense" },
+    { id: "med", name: "医療費", type: "expense" },
+    { id: "fun", name: "娯楽・交際費", type: "expense" },
+    { id: "cloth", name: "衣服", type: "expense" },
+    { id: "ins", name: "保険", type: "expense" },
+    { id: "tax", name: "税金・社会保険", type: "expense" },
+    { id: "other", name: "その他の支出", type: "expense" },
+    { id: "lost", name: "使途不明金", type: "expense", sys: true },
+    { id: "uexp", name: "未分類の支出", type: "expense", sys: true }
+  ];
+  function copy(x) { return JSON.parse(JSON.stringify(x)); }
+  var state = { accounts: copy(DEFAULTS), entries: [], holdings: [], seq: 1, updatedAt: 0 };
+  var canSave = true, mode = "expense", editingId = null, dlgAcc = null, dlgHold = null, dlgEdit = null, csvRows = null;
+  var aggMode = "month", repMode = "month", dl = null;
+  var IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+
+  /* ---------- helpers ---------- */
+  function $(id) { return document.getElementById(id); }
+  function pad(n) { return String(n).padStart(2, "0"); }
+  function today() { var d = new Date(); return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+  function yen(n) { return (n < 0 ? "-¥" : "¥") + Math.abs(Math.round(n)).toLocaleString("ja-JP"); }
+  function num(n) { return Number(n).toLocaleString("ja-JP", { maximumFractionDigits: 4 }); }
+  function pct(r) { return r == null || !isFinite(r) ? "—" : (Math.round(r * 1000) / 10).toFixed(1) + "%"; }
+  function el(tag, attrs) {
+    var n = document.createElement(tag), k;
+    if (attrs) for (k in attrs) {
+      var v = attrs[k];
+      if (k === "class") n.className = v;
+      else if (k === "text") n.textContent = v;
+      else if (k.slice(0, 2) === "on") n.addEventListener(k.slice(2), v);
+      else if (v !== false && v != null) n.setAttribute(k, v === true ? "" : v);
+    }
+    for (var i = 2; i < arguments.length; i++) {
+      [].concat(arguments[i]).forEach(function (c) {
+        if (c == null) return;
+        n.appendChild(typeof c === "object" ? c : document.createTextNode(String(c)));
+      });
+    }
+    return n;
+  }
+  function td(text, cls) { return el("td", { class: cls || "", text: text }); }
+  function row(cells, cls) { return el("tr", { class: cls || "" }, cells); }
+  function head(labels) {
+    return el("tr", null, labels.map(function (l) {
+      var isNum = l.charAt(0) === "#";
+      return el("th", { class: isNum ? "num" : "", text: isNum ? l.slice(1) : l });
+    }));
+  }
+  function signCls(n) { return n > 0 ? "pos" : n < 0 ? "neg" : ""; }
+  var toastT;
+  function toast(t) { var x = $("toast"); x.textContent = t; x.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(function () { x.classList.remove("show"); }, 3500); }
+  function confirmBtn(label, fn) {
+    var armed = false, t, b = el("button", { type: "button", class: "mini danger", text: label });
+    b.addEventListener("click", function () {
+      if (armed) { clearTimeout(t); fn(); return; }
+      armed = true; b.textContent = "もう一度押すと実行";
+      t = setTimeout(function () { armed = false; b.textContent = label; }, 3000);
+    });
+    return b;
+  }
+  function openDlg(d) { if (typeof d.showModal === "function") d.showModal(); else { d.classList.add("fb"); d.setAttribute("open", ""); } }
+  function closeDlg(d) { if (typeof d.close === "function") d.close(); else d.removeAttribute("open"); }
+  function download(name, text, mime) {
+    if (dl) {
+      dl.save({ filename: name, data: text }).then(function () { toast(name + " を保存しました。"); }, function (e) {
+        var c = e && e.code;
+        if (c === "declined") return;
+        if (c === "host_unavailable") toast("このアプリでは保存できません。ブラウザ（Chrome など）で開いて保存してください。");
+        else if (c === "rate_limited") toast("少し待ってからもう一度お試しください。");
+        else toast("ファイルを保存できませんでした。");
+      });
+      return;
+    }
+    try {
+      var url = URL.createObjectURL(new Blob([text], { type: mime }));
+      var a = el("a", { href: url, download: name });
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+    } catch (e) { toast("ファイルを保存できませんでした。"); }
+  }
+  function csvText(rows) {
+    return "﻿" + rows.map(function (r) {
+      return r.map(function (c) { return '"' + String(c == null ? "" : c).replace(/"/g, '""') + '"'; }).join(",");
+    }).join("\r\n");
+  }
+
+  /* ---------- storage ---------- */
+  var LEGACY_KIND = { cash: "cash", bank: "bank", sec: "sec", card: "card" };
+  function kindOf(a) {
+    if (a.kind && KINDS[a.kind] && KINDS[a.kind].type === a.type) return a.kind;
+    return a.type === "asset" ? "oasset" : a.type === "liability" ? "oliab" : a.type;
+  }
+  function normalize(d) {
+    if (!d || !Array.isArray(d.accounts) || !Array.isArray(d.entries)) return null;
+    var ids = {};
+    d.accounts.forEach(function (a) { ids[a.id] = true; });
+    DEFAULTS.forEach(function (a) { if (a.sys && !ids[a.id]) { d.accounts.push(copy(a)); ids[a.id] = true; } });
+    for (var i = 0; i < d.accounts.length; i++) {
+      var a = d.accounts[i];
+      if (!a.id || !a.name || !TYPES[a.type]) return null;
+      if (!a.kind) a.kind = LEGACY_KIND[a.id] && KINDS[LEGACY_KIND[a.id]].type === a.type ? LEGACY_KIND[a.id] : kindOf(a);
+      if (a.id === "sec") a.kind = "sec";
+    }
+    for (var j = 0; j < d.entries.length; j++) {
+      var e = d.entries[j];
+      if (!ids[e.dr] || !ids[e.cr] || !(e.amount > 0) || !/^\d{4}-\d{2}-\d{2}$/.test(e.date)) return null;
+    }
+    var holdings = Array.isArray(d.holdings) ? d.holdings : [];
+    var secIds = {};
+    d.accounts.forEach(function (a) { if (a.kind === "sec") secIds[a.id] = true; });
+    holdings.forEach(function (h) { if (!secIds[h.accId]) h.accId = "sec"; if (h.cls == null) h.cls = ""; });
+    var maxId = 0;
+    d.entries.forEach(function (e) { if (e.id > maxId) maxId = e.id; });
+    holdings.forEach(function (h) { if (h.id > maxId) maxId = h.id; });
+    d.accounts.forEach(function (a) { var m = /^a(\d+)$/.exec(a.id); if (m && +m[1] > maxId) maxId = +m[1]; });
+    return { accounts: d.accounts, entries: d.entries, holdings: holdings, seq: Math.max(Number(d.seq) || 1, maxId + 1), updatedAt: Number(d.updatedAt) || 0 };
+  }
+  function load() {
+    try { var raw = window.localStorage.getItem(KEY); if (raw) { var d = normalize(JSON.parse(raw)); if (d) state = d; } }
+    catch (e) { canSave = false; }
+  }
+  function save() {
+    if (!canSave) return;
+    try { window.localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { canSave = false; }
+  }
+  function commit() { state.updatedAt = Date.now(); save(); schedulePush(); renderAll(); }
+
+  /* ---------- クラウド同期（Claude 上で開いたとき） ---------- */
+  var sync = { db: null, base: "", last: {}, ready: false, timer: null, busy: false, again: false };
+  function syncStatus(t) { $("sync").textContent = t; }
+  function localNote() { return canSave ? "データはこの端末のブラウザに保存されます。" : "この画面ではデータを自動保存できません。バックアップを保存してください。"; }
+  function splitDocs() {
+    var docs = { meta: { k: "meta", accounts: state.accounts, holdings: state.holdings, seq: state.seq, updatedAt: state.updatedAt } };
+    state.entries.forEach(function (e) {
+      var k = "m" + e.date.slice(0, 7);
+      (docs[k] || (docs[k] = { k: k, entries: [] })).entries.push(e);
+    });
+    Object.keys(sync.last).forEach(function (k) { if (!docs[k]) docs[k] = { k: k, entries: [] }; });
+    return docs;
+  }
+  function schedulePush() { if (!sync.ready) return; clearTimeout(sync.timer); sync.timer = setTimeout(pushNow, 800); }
+  function pushNow() {
+    if (!sync.ready) return;
+    if (sync.busy) { sync.again = true; return; }
+    var docs = splitDocs(), todo = [];
+    Object.keys(docs).forEach(function (k) { var s = JSON.stringify(docs[k]); if (s !== sync.last[k]) todo.push([k, s]); });
+    if (!todo.length) return;
+    sync.busy = true; syncStatus("クラウドに保存中…");
+    var i = 0;
+    (function next() {
+      if (i >= todo.length) {
+        sync.busy = false; syncStatus("クラウドに保存済み（スマホとパソコンで同じデータを使えます）");
+        if (sync.again) { sync.again = false; pushNow(); }
+        return;
+      }
+      var k = todo[i][0], s = todo[i][1]; i++;
+      Promise.resolve().then(function () { return sync.db.doc(sync.base + "/" + k).set(JSON.parse(s)); })
+        .then(function () { sync.last[k] = s; next(); }, function () {
+          sync.busy = false; sync.again = false;
+          syncStatus("クラウドに保存できませんでした（この端末には保存済み）。");
+        });
+    })();
+  }
+  function initSync() {
+    if (typeof claude === "undefined" || !claude || typeof claude.use !== "function") { syncStatus(localNote()); return; }
+    syncStatus("クラウドに接続中…（この端末には保存済み）");
+    var done = false;
+    var timer = setTimeout(function () { if (!done) syncStatus(localNote()); }, 10000);
+    Promise.all([claude.use("db"), claude.use("user"), claude.use("downloads")]).then(function (r) {
+      dl = r[2] || null;
+      var db = r[0], user = r[1];
+      if (!db || !user) throw new Error("no db");
+      return user.id().then(function (id) {
+        if (!id) throw new Error("no id");
+        sync.db = db; sync.base = "data/users/" + id;
+        return db.collection(sync.base).get();
+      });
+    }).then(function (snap) {
+      done = true; clearTimeout(timer);
+      var docs = (snap && snap.docs) || [];
+      if (!docs.length) {
+        if (snap && snap.metadata && snap.metadata.fromCache) { syncStatus("クラウドを確認できませんでした（この端末には保存済み）。"); return; }
+        sync.ready = true; syncStatus("クラウドに保存済み（スマホとパソコンで同じデータを使えます）");
+        if (state.entries.length || state.updatedAt) schedulePush();
+        return;
+      }
+      var meta = null, entries = [], last = {};
+      docs.forEach(function (d) {
+        var v = d.data ? d.data() : null; if (!v) return;
+        var k = v.k || d.id; last[k] = JSON.stringify(v);
+        if (k === "meta") meta = v; else if (Array.isArray(v.entries)) entries = entries.concat(v.entries);
+      });
+      sync.last = last; sync.ready = true;
+      var remote = meta ? normalize(copy({ accounts: meta.accounts, entries: entries, holdings: meta.holdings || [], seq: meta.seq, updatedAt: meta.updatedAt })) : null;
+      if (remote && remote.updatedAt >= (state.updatedAt || 0)) {
+        state = remote; save(); resetForm(); renderAll();
+        syncStatus("クラウドに保存済み（スマホとパソコンで同じデータを使えます）");
+      } else { schedulePush(); }
+    }).catch(function () { done = true; clearTimeout(timer); syncStatus(localNote()); });
+  }
+
+  /* ---------- ledger ---------- */
+  function acc(id) { for (var i = 0; i < state.accounts.length; i++) if (state.accounts[i].id === id) return state.accounts[i]; return null; }
+  function accName(id) { var a = acc(id); return a ? a.name : "?"; }
+  function isSec(a) { return kindOf(a) === "sec"; }
+  function secAccounts() { return state.accounts.filter(isSec); }
+  function addEntry(date, dr, cr, amount, memo, extra) {
+    amount = Math.round(amount);
+    if (!(amount > 0)) return;
+    var e = { id: state.seq++, date: date, dr: dr, cr: cr, amount: amount, memo: memo || "" };
+    if (extra) for (var k in extra) e[k] = extra[k];
+    state.entries.push(e);
+  }
+  function sums(filter) {
+    var m = {};
+    state.accounts.forEach(function (a) { m[a.id] = { d: 0, c: 0 }; });
+    state.entries.forEach(function (e) {
+      if (filter && !filter(e)) return;
+      if (m[e.dr]) m[e.dr].d += e.amount;
+      if (m[e.cr]) m[e.cr].c += e.amount;
+    });
+    return m;
+  }
+  function natural(a, s) { return (a.type === "asset" || a.type === "expense") ? s.d - s.c : s.c - s.d; }
+  function month() { var v = $("month").value; return /^\d{4}-\d{2}$/.test(v) ? v : today().slice(0, 7); }
+  function upTo(m) { var lim = m + "-31"; return function (e) { return e.date <= lim; }; }
+  function inMonth(m) { return function (e) { return e.date.slice(0, 7) === m; }; }
+  function inYear(y) { return function (e) { return e.date.slice(0, 4) === y; }; }
+  function monthAdd(m, n) { var y = +m.slice(0, 4), mo = +m.slice(5) - 1 + n; y += Math.floor(mo / 12); mo = ((mo % 12) + 12) % 12; return y + "-" + pad(mo + 1); }
+  function totalsOf(s) {
+    var t = { asset: 0, liability: 0, equity: 0, income: 0, expense: 0, inv: 0 };
+    state.accounts.forEach(function (a) {
+      var v = natural(a, s[a.id]);
+      if (a.inv) t.inv += v; else t[a.type] += v;
+    });
+    return t;
+  }
+  function manualAccounts(types, simple) {
+    return state.accounts.filter(function (a) {
+      if (isSec(a) || types.indexOf(a.type) < 0) return false;
+      return !(simple && (a.inv || a.id === "open"));
+    });
+  }
+  function fillSelect(sel, list, opt) {
+    opt = opt || {};
+    var prev = sel.value;
+    sel.innerHTML = "";
+    if (opt.placeholder) sel.appendChild(el("option", { value: "", text: opt.placeholder }));
+    (opt.extra || []).forEach(function (x) { sel.appendChild(el("option", { value: x[0], text: x[1] })); });
+    if (opt.grouped) {
+      KIND_ORDER.forEach(function (k) {
+        var items = list.filter(function (a) { return kindOf(a) === k; });
+        if (!items.length) return;
+        sel.appendChild(el("optgroup", { label: KINDS[k].label }, items.map(function (a) { return el("option", { value: a.id, text: a.name }); })));
+      });
+    } else list.forEach(function (a) { sel.appendChild(el("option", { value: a.id, text: a.name })); });
+    if (prev) for (var i = 0; i < sel.options.length; i++) if (sel.options[i].value === prev) { sel.value = prev; break; }
+  }
+  function dayLabel(d) { return +d === 31 ? "末日" : d + "日"; }
+  function accDetail(a) {
+    var k = kindOf(a), p = [];
+    if (a.inst) p.push(a.inst);
+    if (k === "bank" && a.dep) p.push(a.dep);
+    if (k === "card") {
+      if (a.brand) p.push(a.brand);
+      if (a.close) p.push(dayLabel(a.close) + "締め");
+      if (a.pay) p.push("翌月" + dayLabel(a.pay) + "払い");
+      if (a.payAcc && acc(a.payAcc)) p.push("引落：" + accName(a.payAcc));
+    }
+    if (k === "sec" && a.secType) p.push(a.secType);
+    return p.join("・");
+  }
+  function nameCell(a) { var d = accDetail(a); return el("td", null, a.name, d ? el("span", { class: "det", text: d }) : null); }
+
+  /* ---------- タブ ---------- */
+  var TABS = ["home", "journal", "accounts", "sec", "agg", "report"];
+  function showTab(t) {
+    [].forEach.call($("tabs").children, function (x) { x.classList.toggle("on", x.dataset.tab === t); });
+    TABS.forEach(function (x) { $("tab-" + x).hidden = x !== t; });
+    window.scrollTo(0, 0);
+  }
+
+  /* ---------- 月間サマリー ---------- */
+  function balanceRows(tb, s) {
+    var net = 0;
+    ["bank", "cash", "sec", "oasset", "card", "loan", "oliab"].forEach(function (k) {
+      var list = state.accounts.filter(function (a) { return kindOf(a) === k; });
+      if (!list.length) return;
+      var sub = 0;
+      tb.appendChild(el("tr", { class: "group" }, el("td", { colspan: "2", text: KINDS[k].label })));
+      list.forEach(function (a) { var v = natural(a, s[a.id]); sub += v; tb.appendChild(row([nameCell(a), td(yen(v), "num")])); });
+      if (list.length > 1) tb.appendChild(row([td(KINDS[k].label.replace(/（.*）/, "") + " 合計"), td(yen(sub), "num")], "subt"));
+      net += KINDS[k].type === "asset" ? sub : -sub;
+    });
+    tb.appendChild(row([td("純資産（資産 − 負債）"), td(yen(net), "num")], "total"));
+  }
+  function renderHome() {
+    var m = month(), t = totalsOf(sums(inMonth(m))), sEnd = sums(upTo(m)), tEnd = totalsOf(sEnd);
+    $("cIncome").textContent = yen(t.income);
+    $("cExpense").textContent = yen(t.expense);
+    $("cInv").textContent = yen(t.inv); $("cInv").className = "value " + signCls(t.inv);
+    $("cNet").textContent = yen(tEnd.asset - tEnd.liability);
+
+    var tb = $("homeBal"); tb.innerHTML = "";
+    tb.appendChild(head(["口座", "#残高"]));
+    balanceRows(tb, sEnd);
+
+    var tr = $("homeTrend"); tr.innerHTML = "";
+    tr.appendChild(head(["月", "#収入", "#支出", "#収支", "#投資損益", "#月末の純資産"]));
+    for (var i = 5; i >= 0; i--) {
+      var mm = monthAdd(m, -i), x = totalsOf(sums(inMonth(mm))), y = totalsOf(sums(upTo(mm)));
+      tr.appendChild(row([td(mm.replace("-", "年") + "月"), td(yen(x.income), "num"), td(yen(x.expense), "num"),
+        td(yen(x.income - x.expense), "num " + signCls(x.income - x.expense)), td(yen(x.inv), "num " + signCls(x.inv)), td(yen(y.asset - y.liability), "num")]));
+    }
+  }
+
+  /* ---------- 仕訳入力 ---------- */
+  var ALL = ["asset", "liability", "equity", "income", "expense"];
+  var MODES = {
+    expense: { dr: ["expense"], cr: ["asset", "liability"], drL: "何に使った？（借方）", crL: "どこから払った？（貸方）" },
+    income: { dr: ["asset"], cr: ["income"], drL: "どこに入った？（借方）", crL: "何の収入？（貸方）" },
+    transfer: { dr: ["asset", "liability"], cr: ["asset", "liability"], drL: "移動先・返済先（借方）", crL: "移動元（貸方）" },
+    free: { dr: ALL, cr: ALL, drL: "借方（左側）", crL: "貸方（右側）" }
+  };
+  function renderForm() {
+    var c = MODES[mode], simple = mode !== "free";
+    $("fDrL").textContent = c.drL; $("fCrL").textContent = c.crL;
+    var gDr = !simple || c.dr.length > 1, gCr = !simple || c.cr.length > 1;
+    fillSelect($("fDr"), manualAccounts(c.dr, simple), { grouped: gDr });
+    fillSelect($("fCr"), manualAccounts(c.cr, simple), { grouped: gCr });
+    if ($("fDr").value === $("fCr").value && $("fCr").options.length > 1) {
+      for (var i = 0; i < $("fCr").options.length; i++) if ($("fCr").options[i].value !== $("fDr").value) { $("fCr").value = $("fCr").options[i].value; break; }
+    }
+    [].forEach.call($("modes").children, function (b) { b.classList.toggle("on", b.dataset.mode === mode); });
+    $("formTitle").textContent = editingId ? "仕訳を編集" : "取引を入力";
+    $("fSubmit").textContent = editingId ? "更新する" : "仕訳を追加";
+    $("fCancel").hidden = !editingId;
+    renderPreview();
+  }
+  function renderPreview() {
+    var amt = Number($("fAmount").value) || 0;
+    $("fPreview").textContent = "仕訳： （借方）" + accName($("fDr").value) + " " + amt.toLocaleString("ja-JP") +
+      " ／ （貸方）" + accName($("fCr").value) + " " + amt.toLocaleString("ja-JP");
+  }
+  function resetForm() { editingId = null; $("fAmount").value = ""; $("fMemo").value = ""; $("fError").textContent = ""; }
+  function startEdit(e) {
+    editingId = e.id; mode = "free"; renderForm();
+    $("fDate").value = e.date; $("fAmount").value = e.amount; $("fMemo").value = e.memo;
+    $("fDr").value = e.dr; $("fCr").value = e.cr;
+    renderForm(); window.scrollTo(0, 0);
+  }
+  function renderJournal() {
+    var m = month(), tb = $("journal"); tb.innerHTML = "";
+    var list = state.entries.filter(inMonth(m)).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : b.id - a.id; });
+    $("journalEmpty").style.display = list.length ? "none" : "block";
+    if (!list.length) return;
+    tb.appendChild(head(["日付", "借方", "貸方", "#金額", "摘要", ""]));
+    list.forEach(function (e) {
+      var ops = el("td", { style: "white-space:nowrap" });
+      if (e.hid) ops.appendChild(el("span", { class: "tag", text: "証券" }));
+      else {
+        ops.appendChild(el("button", { type: "button", class: "mini", text: "編集", onclick: function () { startEdit(e); } }));
+        ops.appendChild(document.createTextNode(" "));
+        ops.appendChild(confirmBtn("削除", function () {
+          state.entries = state.entries.filter(function (x) { return x.id !== e.id; });
+          if (editingId === e.id) resetForm();
+          commit();
+        }));
+      }
+      tb.appendChild(row([td(e.date.slice(5).replace(/-/g, "/")), sideCell(e, "dr", "uexp"), sideCell(e, "cr", "uinc"), td(yen(e.amount), "num"), td(e.memo), ops]));
+    });
+  }
+  function sideCell(e, side, unclassified) {
+    if (e[side] !== unclassified || e.hid) return td(accName(e[side]));
+    var other = side === "dr" ? e.cr : e.dr;
+    var sel = el("select", { "aria-label": "分類を選ぶ" });
+    fillSelect(sel, manualAccounts(ALL, false).filter(function (a) { return a.id !== other && a.id !== unclassified; }), { grouped: true, placeholder: "未分類 → 分類を選ぶ" });
+    sel.addEventListener("change", function () { if (sel.value) { e[side] = sel.value; commit(); } });
+    return el("td", null, sel);
+  }
+
+  /* ---------- 口座・残高 ---------- */
+  function isUsed(a) {
+    return state.entries.some(function (e) { return e.dr === a.id || e.cr === a.id; }) ||
+      state.holdings.some(function (h) { return h.accId === a.id; });
+  }
+  function renderAccounts() {
+    var s = sums(), tb = $("accTable"); tb.innerHTML = "";
+    tb.appendChild(head(["名称", "#現在の帳簿残高"]));
+    KIND_ORDER.forEach(function (k) {
+      var list = state.accounts.filter(function (a) { return kindOf(a) === k; });
+      if (!list.length) return;
+      tb.appendChild(el("tr", { class: "group" }, el("td", { colspan: "2", text: KINDS[k].label })));
+      list.forEach(function (a) {
+        var ops = el("div", { class: "accops" });
+        ops.appendChild(el("button", { type: "button", class: "mini", text: "編集", onclick: function () { openAcc(a); } }));
+        if ((a.type === "asset" || a.type === "liability") && !isSec(a)) {
+          ops.appendChild(document.createTextNode(" "));
+          ops.appendChild(el("button", { type: "button", class: "mini", text: "残高を入力", onclick: function () { openBalance(a); } }));
+        }
+        if (k === "card") {
+          ops.appendChild(document.createTextNode(" "));
+          ops.appendChild(el("button", { type: "button", class: "mini", text: "引き落とし", onclick: function () { cardPay(a); } }));
+        }
+        var nc = nameCell(a); nc.appendChild(ops);
+        tb.appendChild(row([nc, td(yen(natural(a, s[a.id])), "num")]));
+      });
+    });
+    fillSelect($("mAcc"), manualAccounts(["asset", "liability"], true), { grouped: true });
+    $("saveNote").textContent = sync.ready
+      ? "データはクラウド（あなただけが見られる領域）とこの端末に自動保存されます。念のため、ときどきバックアップも保存してください。"
+      : canSave
+        ? (IOS ? "データはこの Safari に自動保存されます。Safari は7日間開かなかったサイトのデータを消すことがあるため、ホーム画面に追加して使い、定期的にバックアップを保存してください。"
+               : "データはこのブラウザに自動保存されます。別の端末やブラウザとは共有されないので、定期的にバックアップを保存してください。")
+        : "この画面ではデータを自動保存できません。閉じる前に必ず「バックアップを保存」を押してください。";
+  }
+  function cardPay(a) {
+    var bal = natural(a, sums()[a.id]);
+    mode = "transfer"; editingId = null; resetForm(); renderForm(); showTab("journal");
+    $("fDr").value = a.id;
+    if (a.payAcc && acc(a.payAcc)) $("fCr").value = a.payAcc;
+    $("fAmount").value = bal > 0 ? bal : "";
+    $("fMemo").value = a.name + " 引き落とし";
+    $("fDate").value = today();
+    renderPreview();
+    toast("金額と日付を確認して「仕訳を追加」を押してください。");
+  }
+  function openBalance(a) {
+    dlgAcc = a;
+    var has = state.entries.some(function (e) { return e.dr === a.id || e.cr === a.id; });
+    $("bTitle").textContent = a.name + " の残高を入力";
+    $("bBook").textContent = "現在の帳簿残高： " + yen(natural(a, sums()[a.id])) + (a.type === "liability" ? "（借りている・未払いの金額）" : "");
+    $("bActual").value = ""; $("bDate").value = today(); $("bKind").value = has ? "adjust" : "open"; $("bError").textContent = "";
+    openDlg($("balDlg"));
+  }
+  function applyBalance() {
+    var a = dlgAcc, raw = $("bActual").value, target = Math.round(Number(raw)), date = $("bDate").value;
+    if (raw === "" || !Number.isFinite(target)) { $("bError").textContent = "実際の残高を入力してください。"; return; }
+    if (!date) { $("bError").textContent = "日付を入力してください。"; return; }
+    var cur = natural(a, sums(function (e) { return e.date <= date; })[a.id]);
+    var diff = target - cur, open = $("bKind").value === "open";
+    if (diff === 0) { closeDlg($("balDlg")); toast("帳簿残高と一致しています。調整は不要です。"); return; }
+    var up = diff > 0, amt = Math.abs(diff), memo = open ? "開始残高" : "残高調整";
+    var gain = (a.type === "asset") === up;
+    if (a.type === "asset") { if (up) addEntry(date, a.id, open ? "open" : "misc", amt, memo); else addEntry(date, open ? "open" : "lost", a.id, amt, memo); }
+    else { if (up) addEntry(date, open ? "open" : "lost", a.id, amt, memo); else addEntry(date, a.id, open ? "open" : "misc", amt, memo); }
+    closeDlg($("balDlg")); commit();
+    toast(a.name + " の残高を " + yen(target) + " に合わせました（" + (gain ? "+" : "-") + yen(amt).replace("-", "") + "）。");
+  }
+
+  /* ---------- 口座の追加・編集 ---------- */
+  (function initAccDlg() {
+    fillSelect($("acDep"), DEP_TYPES.map(function (x) { return { id: x, name: x }; }));
+    fillSelect($("acSecType"), SEC_TYPES.map(function (x) { return { id: x, name: x }; }));
+    var days = [{ id: "", name: "未設定" }];
+    for (var d = 1; d <= 30; d++) days.push({ id: String(d), name: d + "日" });
+    days.push({ id: "31", name: "末日" });
+    fillSelect($("acClose"), days); fillSelect($("acPay"), days);
+  })();
+  function accFields() {
+    var k = $("acKind").value, showOpen = !dlgEdit && ["bank", "cash", "oasset", "card", "loan", "oliab"].indexOf(k) >= 0;
+    [].forEach.call(document.querySelectorAll("#accDlg [data-k]"), function (x) {
+      var ks = x.dataset.k.split(" ");
+      x.hidden = !(ks.indexOf(k) >= 0 || (ks[0] === "open" && showOpen));
+    });
+    $("acInstL").textContent = (KINDS[k] && KINDS[k].inst) || "メモ";
+    $("acOpenL").textContent = KINDS[k] && KINDS[k].type === "liability" ? "現在の利用残高・未払い額（任意・円）" : "現在の残高（任意・円）";
+    $("acName").placeholder = { bank: "例：○○銀行 普通", card: "例：○○カード", sec: "例：○○証券 NISA", cash: "例：交通系IC", loan: "例：住宅ローン", income: "例：副業収入", expense: "例：教育費" }[k] || "";
+  }
+  function openAcc(a, presetKind) {
+    dlgEdit = a || null;
+    var ks = KIND_ORDER.filter(function (k) {
+      if (a) return KINDS[k].type === a.type;
+      return k !== "equity";
+    });
+    var sel = $("acKind"); sel.innerHTML = "";
+    ks.forEach(function (k) { sel.appendChild(el("option", { value: k, text: KINDS[k].label })); });
+    sel.value = a ? kindOf(a) : presetKind || "bank";
+    sel.disabled = !!(a && (a.sys || ks.length < 2));
+    $("acTitle").textContent = a ? a.name + " を編集" : "口座・科目を追加";
+    $("acName").value = a ? a.name : "";
+    $("acInst").value = a && a.inst || "";
+    $("acDep").value = a && a.dep || "普通預金";
+    $("acBrand").value = a && a.brand || "";
+    $("acClose").value = a && a.close ? String(a.close) : "";
+    $("acPay").value = a && a.pay ? String(a.pay) : "";
+    fillSelect($("acPayAcc"), state.accounts.filter(function (x) { var k = kindOf(x); return k === "bank" || k === "cash" || k === "oasset"; }), { placeholder: "未設定" });
+    $("acPayAcc").value = a && a.payAcc && acc(a.payAcc) ? a.payAcc : "";
+    $("acSecType").value = a && a.secType || "特定口座";
+    $("acOpen").value = ""; $("acOpenDate").value = today();
+    $("acError").textContent = "";
+    var del = $("acDel"); del.innerHTML = "";
+    if (a && !a.sys && !isUsed(a)) del.appendChild(confirmBtn("この口座・科目を削除", function () {
+      state.accounts = state.accounts.filter(function (x) { return x.id !== a.id; });
+      state.accounts.forEach(function (x) { if (x.payAcc === a.id) delete x.payAcc; });
+      closeDlg($("accDlg")); commit(); toast(a.name + " を削除しました。");
+    }));
+    else if (a && !a.sys) del.appendChild(el("span", { class: "hint", text: "取引があるため削除できません" }));
+    accFields();
+    openDlg($("accDlg"));
+  }
+  function saveAcc() {
+    var k = $("acKind").value, def = KINDS[k], name = $("acName").value.trim(), a = dlgEdit, err = "";
+    if (!name) err = "名称を入力してください。";
+    else if (state.accounts.some(function (x) { return x.name === name && x !== a; })) err = "同じ名称がすでにあります。";
+    var openRaw = $("acOpen").value, openV = openRaw === "" ? 0 : Math.round(Number(openRaw));
+    if (!err && !Number.isFinite(openV)) err = "残高は数字で入力してください。";
+    if (!err && openV && !$("acOpenDate").value) err = "残高の日付を入力してください。";
+    $("acError").textContent = err;
+    if (err) return;
+    var isNew = !a;
+    if (isNew) a = { id: "a" + state.seq++, type: def.type };
+    a.name = name;
+    if (!a.sys || a.id === "sec") a.kind = k;
+    ["inst", "dep", "brand", "close", "pay", "payAcc", "secType"].forEach(function (f) { delete a[f]; });
+    var inst = $("acInst").value.trim();
+    if (inst && k !== "income" && k !== "expense" && k !== "equity") a.inst = inst;
+    if (k === "bank") a.dep = $("acDep").value;
+    if (k === "card") {
+      var b = $("acBrand").value.trim(); if (b) a.brand = b;
+      if ($("acClose").value) a.close = +$("acClose").value;
+      if ($("acPay").value) a.pay = +$("acPay").value;
+      if ($("acPayAcc").value) a.payAcc = $("acPayAcc").value;
+    }
+    if (k === "sec") a.secType = $("acSecType").value;
+    if (isNew) {
+      state.accounts.push(a);
+      if (openV) {
+        var amt = Math.abs(openV), d = $("acOpenDate").value, plus = openV > 0;
+        if (def.type === "asset") { if (plus) addEntry(d, a.id, "open", amt, "開始残高"); else addEntry(d, "open", a.id, amt, "開始残高"); }
+        else { if (plus) addEntry(d, "open", a.id, amt, "開始残高"); else addEntry(d, a.id, "open", amt, "開始残高"); }
+      }
+    }
+    closeDlg($("accDlg")); commit();
+    toast(name + (isNew ? " を追加しました。" : " を更新しました。"));
+  }
+
+  /* ---------- CSV取り込み ---------- */
+  function parseCSV(t) {
+    var rows = [], r = [], cur = "", q = false;
+    for (var i = 0; i < t.length; i++) {
+      var ch = t[i];
+      if (q) { if (ch === '"') { if (t[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += ch; }
+      else if (ch === '"') q = true;
+      else if (ch === ",") { r.push(cur); cur = ""; }
+      else if (ch === "\n") { r.push(cur); rows.push(r); r = []; cur = ""; }
+      else if (ch !== "\r" && ch !== "﻿") cur += ch;
+    }
+    if (cur !== "" || r.length) { r.push(cur); rows.push(r); }
+    return rows.filter(function (x) { return x.some(function (c) { return c.trim() !== ""; }); });
+  }
+  function parseDate(s) {
+    s = String(s == null ? "" : s).trim();
+    var m = s.match(/^(\d{4})[\/\-.年](\d{1,2})[\/\-.月](\d{1,2})/) || s.match(/^(\d{4})(\d{2})(\d{2})$/);
+    if (!m) return null;
+    var mo = +m[2], d = +m[3];
+    if (mo < 1 || mo > 12 || d < 1 || d > 31) return null;
+    return m[1] + "-" + pad(mo) + "-" + pad(d);
+  }
+  function parseAmt(s) {
+    s = String(s == null ? "" : s).replace(/[,¥￥円\s]/g, "").replace(/^\((.*)\)$/, "-$1").replace(/^▲/, "-");
+    if (s === "") return 0;
+    var n = Number(s);
+    return Number.isFinite(n) ? Math.round(n) : NaN;
+  }
+  function decode(buf) {
+    try { return new TextDecoder("utf-8", { fatal: true }).decode(buf); }
+    catch (e) { return new TextDecoder("shift_jis").decode(buf); }
+  }
+  function guess(headers, words) {
+    for (var i = 0; i < headers.length; i++) for (var j = 0; j < words.length; j++) if (String(headers[i]).indexOf(words[j]) >= 0) return i;
+    return -1;
+  }
+  function setupCsv(rows) {
+    csvRows = rows;
+    var width = rows.reduce(function (w, r) { return Math.max(w, r.length); }, 0), h = rows[0];
+    var opts = [];
+    for (var i = 0; i < width; i++) opts.push({ id: String(i), name: "列" + (i + 1) + "：" + (h[i] || "").slice(0, 14) });
+    ["mDate", "mDesc", "mOut", "mIn"].forEach(function (id) { $(id).innerHTML = ""; fillSelect($(id), opts); });
+    var g = [guess(h, ["日付", "年月日", "取引日", "利用日", "ご利用日"]), guess(h, ["摘要", "内容", "お取引", "利用店", "ご利用先"]), guess(h, ["出金", "引出", "支払", "利用金額", "ご利用金額"]), guess(h, ["入金", "預入", "預り"])];
+    ["mDate", "mDesc", "mOut", "mIn"].forEach(function (id, k) { $(id).value = String(g[k] >= 0 ? g[k] : Math.min(k, width - 1)); });
+    $("csvMap").hidden = false;
+    renderCsvPreview();
+  }
+  function renderCsvPreview() {
+    var tb = $("csvPreview"); tb.innerHTML = "";
+    if (!csvRows) return;
+    csvRows.slice(0, 5).forEach(function (r, i) {
+      tb.appendChild(el("tr", null, r.map(function (c) { return el(i === 0 && $("mHead").checked ? "th" : "td", { text: c }); })));
+    });
+  }
+  function importCsv() {
+    var accId = $("mAcc").value, a = acc(accId);
+    if (!csvRows || !a) return;
+    var cD = +$("mDate").value, cM = +$("mDesc").value, cO = +$("mOut").value, cI = +$("mIn").value;
+    var rows = $("mHead").checked ? csvRows.slice(1) : csvRows, added = 0, dup = 0, bad = 0;
+    var seen = {};
+    function key(date, dr, cr, amt, memo) { return [date, dr, cr, amt, memo].join("|"); }
+    state.entries.forEach(function (e) { if (e.src === "csv") { var k = key(e.date, e.dr, e.cr, e.amount, e.memo); seen[k] = (seen[k] || 0) + 1; } });
+    rows.forEach(function (r) {
+      var date = parseDate(r[cD]), out, inn;
+      if (cO === cI) { var v = parseAmt(r[cO]); out = v < 0 ? -v : 0; inn = v > 0 ? v : 0; }
+      else { out = Math.abs(parseAmt(r[cO])); inn = Math.abs(parseAmt(r[cI])); }
+      if (!date || isNaN(out) || isNaN(inn) || (!out && !inn)) { bad++; return; }
+      var memo = String(r[cM] || "").trim().slice(0, 60);
+      // 資産口座：出金＝貸方、入金＝借方。負債（カード）：利用＝貸方、返金・返済＝借方。
+      [[out, "uexp", accId], [inn, accId, "uinc"]].forEach(function (x) {
+        if (!x[0]) return;
+        var k = key(date, x[1], x[2], x[0], memo);
+        if (seen[k] > 0) { seen[k]--; dup++; return; }
+        addEntry(date, x[1], x[2], x[0], memo, { src: "csv" }); added++;
+      });
+    });
+    $("csvMap").hidden = true; $("csvFile").value = ""; csvRows = null;
+    commit();
+    toast(added + "件を取り込みました" + (dup ? "／取り込み済み " + dup + "件を除外" : "") + (bad ? "／読み取れない行 " + bad + "件" : "") + "。");
+  }
+
+  /* ---------- 有価証券 ---------- */
+  function renderSec() {
+    var tb = $("secTable"); tb.innerHTML = "";
+    var val = 0, cost = 0;
+    state.holdings.forEach(function (h) { val += h.book; cost += h.costTotal; });
+    $("sVal").textContent = yen(val); $("sCost").textContent = yen(cost);
+    $("sPL").textContent = yen(val - cost); $("sPL").className = "value " + signCls(val - cost);
+    $("secEmpty").style.display = state.holdings.length ? "none" : "block";
+    if (state.holdings.length) {
+      tb.appendChild(head(["銘柄", "#評価額・含み損益"]));
+      secAccounts().forEach(function (sa) {
+        var hs = state.holdings.filter(function (h) { return h.accId === sa.id; });
+        if (!hs.length) return;
+        tb.appendChild(el("tr", { class: "group" }, el("td", { colspan: "2", text: sa.name + (accDetail(sa) ? "（" + accDetail(sa) + "）" : "") })));
+        hs.forEach(function (h) {
+          var inp = el("input", { type: "number", min: "0", step: "any", inputmode: "decimal", value: h.price, "aria-label": h.name + " の現在値", style: "max-width:140px" });
+          var upd = el("button", { type: "button", class: "mini", text: "現在値を更新", onclick: function () {
+            var p = Number(inp.value);
+            if (inp.value === "" || !(p >= 0)) { toast("現在値を正しく入力してください。"); return; }
+            updatePrice(h, p); commit(); toast(h.name + " の評価額を更新しました。");
+          } });
+          var pl = h.book - h.costTotal;
+          var name = el("td", null, h.name, h.code ? el("span", { class: "tag", text: h.code }) : null,
+            el("span", { class: "det", text: [h.cls, h.broker, "数量 " + num(h.qty), "平均取得単価 " + yen(h.cost)].filter(Boolean).join("・") }),
+            el("div", { class: "accops", style: "align-items:center" }, inp, upd),
+            el("div", { class: "accops" },
+              el("button", { type: "button", class: "mini", text: "買増", onclick: function () { openBuy(h); } }),
+              el("button", { type: "button", class: "mini", text: "売却", onclick: function () { openSell(h); } }),
+              confirmBtn("取消", function () {
+                state.entries = state.entries.filter(function (e) { return e.hid !== h.id; });
+                state.holdings = state.holdings.filter(function (x) { return x.id !== h.id; });
+                commit(); toast(h.name + " の登録と関連する仕訳を取り消しました。");
+              })));
+          var vc = el("td", { class: "num", style: "vertical-align:top" }, yen(h.book), el("span", { class: "det " + signCls(pl), text: (pl > 0 ? "+" : "") + yen(pl) }));
+          tb.appendChild(row([name, vc]));
+        });
+      });
+    }
+    // 証券口座ごと
+    var s = sums(), A = $("secByAcc"); A.innerHTML = "";
+    A.appendChild(head(["証券口座", "#評価額", "#取得額", "#損益"]));
+    var tv = 0, tc = 0;
+    secAccounts().forEach(function (sa) {
+      var v = natural(sa, s[sa.id]), c = 0;
+      state.holdings.forEach(function (h) { if (h.accId === sa.id) c += h.costTotal; });
+      tv += v; tc += c;
+      var ops = el("td", null, el("button", { type: "button", class: "mini", text: "編集", onclick: function () { openAcc(sa); } }));
+      var nc = nameCell(sa); nc.appendChild(el("span", { class: "det" }, ops.firstChild));
+      A.appendChild(row([nc, td(yen(v), "num"), td(yen(c), "num"), td(yen(v - c), "num " + signCls(v - c))]));
+    });
+    A.appendChild(row([td("合計"), td(yen(tv), "num"), td(yen(tc), "num"), td(yen(tv - tc), "num " + signCls(tv - tc))], "total"));
+    // 種類ごと
+    var C = $("secByCls"); C.innerHTML = "";
+    C.appendChild(head(["種類", "#評価額", "#構成比", "#損益"]));
+    var by = {};
+    state.holdings.forEach(function (h) { var k = h.cls || "未設定"; by[k] = by[k] || { v: 0, c: 0 }; by[k].v += h.book; by[k].c += h.costTotal; });
+    Object.keys(by).sort(function (a, b) { return by[b].v - by[a].v; }).forEach(function (k) {
+      C.appendChild(row([td(k), td(yen(by[k].v), "num"), td(pct(val ? by[k].v / val : null), "num"), td(yen(by[k].v - by[k].c), "num " + signCls(by[k].v - by[k].c))]));
+    });
+    if (!Object.keys(by).length) C.appendChild(row([el("td", { colspan: "4", class: "empty", text: "銘柄を追加すると表示されます。" })]));
+
+    fillSelect($("hAcc"), secAccounts());
+    var pay = manualAccounts(["asset", "liability"], true);
+    fillSelect($("hFrom"), pay, { grouped: true, extra: [["open", "すでに保有している（開始残高として登録）"]] });
+    fillSelect($("uFrom"), pay, { grouped: true });
+    fillSelect($("sTo"), manualAccounts(["asset"], true), { grouped: true });
+    var cl = $("clsList"), seenCls = {};
+    cl.innerHTML = "";
+    CLS_PRESET.concat(state.holdings.map(function (h) { return h.cls; })).forEach(function (c) {
+      if (c && !seenCls[c]) { seenCls[c] = true; cl.appendChild(el("option", { value: c })); }
+    });
+  }
+  function updatePrice(h, p) {
+    var nb = Math.round(p * h.qty), diff = nb - h.book;
+    if (diff > 0) addEntry(today(), h.accId, "evalpl", diff, h.name + " 評価替え", { hid: h.id });
+    else if (diff < 0) addEntry(today(), "evalpl", h.accId, -diff, h.name + " 評価替え", { hid: h.id });
+    h.price = p; h.book = nb;
+  }
+  function addHolding() {
+    var name = $("hName").value.trim(), qty = Number($("hQty").value), cost = Number($("hCost").value), date = $("hDate").value, from = $("hFrom").value, accId = $("hAcc").value;
+    var err = "";
+    if (!name) err = "銘柄名を入力してください。";
+    else if (!accId || !acc(accId)) err = "証券口座を選んでください。";
+    else if (!(qty > 0)) err = "数量を正しく入力してください。";
+    else if (!(cost > 0)) err = "取得単価を正しく入力してください。";
+    else if (!date) err = "取得日を入力してください。";
+    else if (!from) err = "支払元を選んでください。";
+    else if (Math.round(qty * cost) < 1) err = "取得金額が1円未満です。";
+    $("hError").textContent = err;
+    if (err) return;
+    var total = Math.round(qty * cost);
+    var h = { id: state.seq++, name: name, code: $("hCode").value.trim(), cls: $("hCls").value.trim(), accId: accId, qty: qty, cost: cost, price: cost, book: total, costTotal: total };
+    state.holdings.push(h);
+    addEntry(date, accId, from, total, name + (from === "open" ? " 保有分の登録" : " 購入"), { hid: h.id });
+    ["hName", "hCode", "hCls", "hQty", "hCost"].forEach(function (id) { $(id).value = ""; });
+    commit(); toast(name + " を追加しました。");
+  }
+  function openBuy(h) {
+    dlgHold = h;
+    $("uTitle").textContent = h.name + " を買い増し";
+    $("uQty").value = ""; $("uPrice").value = h.price; $("uDate").value = today(); $("uError").textContent = "";
+    openDlg($("buyDlg"));
+  }
+  function applyBuy() {
+    var h = dlgHold, qty = Number($("uQty").value), price = Number($("uPrice").value), date = $("uDate").value, from = $("uFrom").value, err = "";
+    if (!(qty > 0)) err = "数量を正しく入力してください。";
+    else if (!(price > 0)) err = "取得単価を正しく入力してください。";
+    else if (!date) err = "購入日を入力してください。";
+    else if (!from) err = "支払元を選んでください。";
+    else if (Math.round(qty * price) < 1) err = "取得金額が1円未満です。";
+    $("uError").textContent = err;
+    if (err) return;
+    var total = Math.round(qty * price);
+    addEntry(date, h.accId, from, total, h.name + " 買い増し", { hid: h.id });
+    h.qty += qty; h.costTotal += total; h.book += total; h.cost = h.costTotal / h.qty;
+    closeDlg($("buyDlg")); commit(); toast(h.name + " の買い増しを記録しました。");
+  }
+  function openSell(h) {
+    dlgHold = h;
+    $("sTitle").textContent = h.name + " を売却";
+    $("sQty").value = h.qty; $("sAmt").value = h.book; $("sDate").value = today(); $("sError").textContent = "";
+    openDlg($("sellDlg"));
+  }
+  function applySell() {
+    var h = dlgHold, qty = Number($("sQty").value), amt = Math.round(Number($("sAmt").value)), date = $("sDate").value, to = $("sTo").value;
+    var err = "";
+    if (!(qty > 0) || qty > h.qty + 1e-9) err = "売却数量は保有数量（" + num(h.qty) + "）以内で入力してください。";
+    else if ($("sAmt").value === "" || !(amt >= 0)) err = "受取金額を入力してください。";
+    else if (!date) err = "売却日を入力してください。";
+    else if (!to) err = "入金先を選んでください。";
+    $("sError").textContent = err;
+    if (err) return;
+    var all = h.qty - qty < 1e-9, ratio = all ? 1 : qty / h.qty;
+    var portion = all ? h.book : Math.round(h.book * ratio), costPart = all ? h.costTotal : Math.round(h.costTotal * ratio);
+    var pl = amt - portion, x = { hid: h.id };
+    if (pl >= 0) {
+      addEntry(date, to, h.accId, portion, h.name + " 売却", x);
+      addEntry(date, to, "salepl", pl, h.name + " 売却益", x);
+    } else {
+      addEntry(date, to, h.accId, amt, h.name + " 売却", x);
+      addEntry(date, "salepl", h.accId, -pl, h.name + " 売却損", x);
+    }
+    if (all) state.holdings = state.holdings.filter(function (y) { return y.id !== h.id; });
+    else { h.qty = h.qty - qty; h.book -= portion; h.costTotal -= costPart; }
+    closeDlg($("sellDlg")); commit();
+    toast(h.name + " の売却を記録しました（取得額に対する損益 " + yen(amt - costPart) + "）。");
+  }
+
+  /* ---------- 月次・年次集計 ---------- */
+  function yearRange() {
+    var cur = +today().slice(0, 4), lo = cur, hi = cur;
+    state.entries.forEach(function (e) { var y = +e.date.slice(0, 4); if (y < lo) lo = y; if (y > hi) hi = y; });
+    return [lo, hi];
+  }
+  function periods() {
+    var list = [], nowM = today().slice(0, 7);
+    if (aggMode === "month") {
+      var y = month().slice(0, 4);
+      for (var i = 1; i <= 12; i++) {
+        var k = y + "-" + pad(i);
+        list.push({ key: k, label: i + "月", fin: inMonth(k), fup: upTo(k), future: k > nowM });
+      }
+    } else {
+      var r = yearRange();
+      for (var yy = r[0]; yy <= r[1]; yy++) {
+        var ys = String(yy);
+        list.push({ key: ys, label: ys + "年", fin: inYear(ys), fup: upTo(ys + "-12"), future: ys > nowM.slice(0, 4) });
+      }
+    }
+    list.forEach(function (p) { p.sIn = sums(p.fin); p.tIn = totalsOf(p.sIn); p.sUp = sums(p.fup); p.tUp = totalsOf(p.sUp); });
+    return list;
+  }
+  // セル: {t:文字} / {n:金額, c:符号色} / {p:比率}
+  function buildAgg() {
+    var P = periods(), labels = P.map(function (p) { return p.label; }), out = [];
+    var unit = aggMode === "month" ? "月" : "年";
+    // 1. 収支の推移
+    var t1 = { title: "収支の推移", head: [unit, "#収入", "#支出", "#収支", "#貯蓄率", "#投資損益", "#期末の純資産"], rows: [] };
+    var TI = 0, TE = 0, TV = 0, active = 0, lastNet = null;
+    P.forEach(function (p) {
+      var i = p.tIn.income, e = p.tIn.expense, v = p.tIn.inv, net = p.tUp.asset - p.tUp.liability;
+      TI += i; TE += e; TV += v; if (i || e || v) active++;
+      if (!p.future) lastNet = net;
+      t1.rows.push({ cls: p.future ? "dim" : "", cells: [{ t: p.label }, { n: i }, { n: e }, { n: i - e, c: 1 }, { p: i > 0 ? (i - e) / i : null }, { n: v, c: 1 }, p.future ? { t: "—" } : { n: net }] });
+    });
+    t1.rows.push({ cls: "total", cells: [{ t: "合計" }, { n: TI }, { n: TE }, { n: TI - TE, c: 1 }, { p: TI > 0 ? (TI - TE) / TI : null }, { n: TV, c: 1 }, lastNet == null ? { t: "—" } : { n: lastNet }] });
+    if (aggMode === "month") {
+      var n = Math.max(active, 1);
+      t1.rows.push({ cls: "subt", cells: [{ t: "月平均" }, { n: TI / n }, { n: TE / n }, { n: (TI - TE) / n, c: 1 }, { t: "" }, { n: TV / n, c: 1 }, { t: "" }] });
+    }
+    out.push(t1);
+    // 2,3. 科目別
+    function byAccount(title, type) {
+      var t = { title: title, head: ["科目"].concat(labels.map(function (l) { return "#" + l; }), ["#合計", "#構成比"]), rows: [] };
+      var list = state.accounts.filter(function (a) { return a.type === type && !a.inv; }).map(function (a) {
+        var vals = P.map(function (p) { return natural(a, p.sIn[a.id]); }), tot = vals.reduce(function (x, y) { return x + y; }, 0);
+        return { a: a, vals: vals, tot: tot };
+      }).filter(function (x) { return x.vals.some(function (v) { return v; }); }).sort(function (x, y) { return y.tot - x.tot; });
+      var grand = list.reduce(function (s, x) { return s + x.tot; }, 0);
+      list.forEach(function (x) {
+        t.rows.push({ cells: [{ t: x.a.name }].concat(x.vals.map(function (v) { return { n: v }; }), [{ n: x.tot }, { p: grand ? x.tot / grand : null }]) });
+      });
+      if (!list.length) t.rows.push({ cells: [{ t: "この期間の記録はありません。" }] });
+      else t.rows.push({ cls: "total", cells: [{ t: "合計" }].concat(P.map(function (p, i) { return { n: list.reduce(function (s, x) { return s + x.vals[i]; }, 0) }; }), [{ n: grand }, { p: 1 }]) });
+      return t;
+    }
+    out.push(byAccount("支出の内訳（科目別）", "expense"));
+    out.push(byAccount("収入の内訳（科目別）", "income"));
+    // 4. 資産・負債の推移
+    var t4 = { title: "資産・負債の推移（期末残高）", head: ["区分"].concat(labels.map(function (l) { return "#" + l; })), rows: [] };
+    ["bank", "cash", "sec", "oasset", "card", "loan", "oliab"].forEach(function (k) {
+      var accs = state.accounts.filter(function (a) { return kindOf(a) === k; });
+      if (!accs.length) return;
+      var vals = P.map(function (p) { return accs.reduce(function (s, a) { return s + natural(a, p.sUp[a.id]); }, 0); });
+      if (!vals.some(function (v) { return v; })) return;
+      t4.rows.push({ cells: [{ t: KINDS[k].label.replace(/（.*）/, "") + (KINDS[k].type === "liability" ? "（負債）" : "") }].concat(P.map(function (p, i) { return p.future ? { t: "—" } : { n: vals[i] }; })) });
+    });
+    t4.rows.push({ cls: "total", cells: [{ t: "純資産" }].concat(P.map(function (p) { return p.future ? { t: "—" } : { n: p.tUp.asset - p.tUp.liability }; })) });
+    out.push(t4);
+    out.summary = { inc: TI, exp: TE, net: lastNet, P: P };
+    return out;
+  }
+  function renderAggTable(tb, t) {
+    tb.innerHTML = "";
+    tb.appendChild(head(t.head));
+    t.rows.forEach(function (r) {
+      tb.appendChild(row(r.cells.map(function (c, i) {
+        if (c.n != null) return td(yen(c.n), "num" + (c.c ? " " + signCls(c.n) : ""));
+        if ("p" in c) return td(pct(c.p), "num");
+        var cell = td(c.t, i ? "num" : "");
+        if (r.cells.length === 1) cell.setAttribute("colspan", String(t.head.length));
+        return cell;
+      }), r.cls));
+    });
+  }
+  function renderAgg() {
+    var y = month().slice(0, 4), tables = buildAgg(), s = tables.summary;
+    [].forEach.call($("aggSeg").children, function (b) { b.classList.toggle("on", b.dataset.v === aggMode); });
+    $("aggYnav").style.visibility = aggMode === "month" ? "visible" : "hidden";
+    $("yLabel").textContent = y + "年";
+    var span = aggMode === "month" ? y + "年" : (s.P[0].key + "〜" + s.P[s.P.length - 1].key + "年");
+    $("aIncL").textContent = span + "の収入"; $("aExpL").textContent = span + "の支出";
+    $("aInc").textContent = yen(s.inc); $("aExp").textContent = yen(s.exp);
+    $("aBal").textContent = yen(s.inc - s.exp) + "（" + pct(s.inc > 0 ? (s.inc - s.exp) / s.inc : null) + "）";
+    $("aBal").className = "value " + signCls(s.inc - s.exp);
+    $("aNetL").textContent = "期末の純資産"; $("aNet").textContent = s.net == null ? "—" : yen(s.net);
+    $("aggT1").textContent = aggMode === "month" ? y + "年の月別収支" : "年別の収支";
+    ["agg1", "agg2", "agg3", "agg4"].forEach(function (id, i) { renderAggTable($(id), tables[i]); });
+  }
+  function exportAgg() {
+    var tables = buildAgg(), rows = [], y = month().slice(0, 4);
+    rows.push([aggMode === "month" ? y + "年 月次集計" : "年次集計"]);
+    tables.forEach(function (t) {
+      rows.push([]); rows.push([t.title]);
+      rows.push(t.head.map(function (h) { return h.charAt(0) === "#" ? h.slice(1) : h; }));
+      t.rows.forEach(function (r) {
+        rows.push(r.cells.map(function (c) { return c.n != null ? Math.round(c.n) : "p" in c ? (c.p == null ? "" : (Math.round(c.p * 1000) / 10) + "%") : c.t; }));
+      });
+    });
+    download((aggMode === "month" ? "getsuji_" + y : "nenji") + "_" + today() + ".csv", csvText(rows), "text/csv;charset=utf-8");
+  }
+
+  /* ---------- 帳票 ---------- */
+  function renderReport() {
+    var m = month(), y = m.slice(0, 4), yearly = repMode === "year";
+    var endKey = yearly ? y + "-12" : m;
+    var sEnd = sums(upTo(endKey)), sPer = sums(yearly ? inYear(y) : inMonth(m));
+    var endLabel = yearly ? y + "年末" : m.slice(0, 4) + "年" + Number(m.slice(5)) + "月末";
+    [].forEach.call($("repSeg").children, function (b) { b.classList.toggle("on", b.dataset.v === repMode); });
+    $("bsLabel").textContent = endLabel; $("tbLabel").textContent = endLabel;
+    $("plLabel").textContent = yearly ? y + "年 1〜12月" : m.slice(0, 4) + "年" + Number(m.slice(5)) + "月";
+    function section(tb, title, filter, s) {
+      var total = 0;
+      tb.appendChild(el("tr", { class: "group" }, el("td", { colspan: "2", text: title })));
+      state.accounts.forEach(function (a) {
+        if (!filter(a)) return;
+        var v = natural(a, s[a.id]);
+        if (!v) return;
+        total += v;
+        tb.appendChild(row([td(a.name), td(yen(v), "num")]));
+      });
+      return total;
+    }
+    function ofType(t) { return function (a) { return a.type === t; }; }
+    var L = $("bsL"), R = $("bsR"); L.innerHTML = ""; R.innerHTML = "";
+    var assets = section(L, "資産", ofType("asset"), sEnd);
+    L.appendChild(row([td("資産合計"), td(yen(assets), "num")], "total"));
+    var liab = section(R, "負債", ofType("liability"), sEnd);
+    var eq = section(R, "純資産", ofType("equity"), sEnd);
+    var t = totalsOf(sEnd), retained = t.income + t.inv - t.expense;
+    R.appendChild(row([td("これまでの損益の累計"), td(yen(retained), "num")]));
+    R.appendChild(row([td("負債・純資産合計"), td(yen(liab + eq + retained), "num")], "total"));
+    var ok = assets === liab + eq + retained;
+    $("bsCheck").textContent = ok ? "✓ 資産合計と負債・純資産合計が一致しています。" : "✗ 左右の合計が一致していません。";
+    $("bsCheck").className = "hint " + (ok ? "ok" : "ng");
+
+    var Pl = $("pl"); Pl.innerHTML = "";
+    var inc = section(Pl, "収益", ofType("income"), sPer);
+    Pl.appendChild(row([td("収益合計"), td(yen(inc), "num")], "total"));
+    var exp = section(Pl, "費用", ofType("expense"), sPer);
+    Pl.appendChild(row([td("費用合計"), td(yen(exp), "num")], "total"));
+    Pl.appendChild(row([td(yearly ? "年間の損益（収益 − 費用）" : "当月の損益（収益 − 費用）"), td(yen(inc - exp), "num " + signCls(inc - exp))], "total"));
+
+    var T = $("tb"); T.innerHTML = "";
+    T.appendChild(head(["勘定科目", "種類", "#借方残高", "#貸方残高"]));
+    var dT = 0, cT = 0;
+    state.accounts.forEach(function (a) {
+      var b = sEnd[a.id].d - sEnd[a.id].c;
+      if (!b) return;
+      if (b > 0) dT += b; else cT -= b;
+      T.appendChild(row([td(a.name), td(TYPES[a.type]), td(b > 0 ? yen(b) : "", "num"), td(b < 0 ? yen(-b) : "", "num")]));
+    });
+    T.appendChild(row([td("合計"), td(""), td(yen(dT), "num"), td(yen(cT), "num")], "total"));
+    $("tbCheck").textContent = dT === cT ? "✓ 借方と貸方の合計が一致しています。" : "✗ 借方と貸方が一致していません。";
+    $("tbCheck").className = "hint " + (dT === cT ? "ok" : "ng");
+  }
+
+  function renderAll() {
+    var m = month(), label = m.slice(0, 4) + "年" + Number(m.slice(5)) + "月";
+    [].forEach.call(document.querySelectorAll(".mLabel"), function (x) { x.textContent = label; });
+    renderHome(); renderForm(); renderJournal(); renderAccounts(); renderSec(); renderAgg(); renderReport();
+  }
+
+  /* ---------- events ---------- */
+  function setMonth(m) { $("month").value = m; renderAll(); }
+  $("tabs").addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (b) showTab(b.dataset.tab); });
+  $("month").addEventListener("change", renderAll);
+  $("mPrev").addEventListener("click", function () { setMonth(monthAdd(month(), -1)); });
+  $("mNext").addEventListener("click", function () { setMonth(monthAdd(month(), 1)); });
+  $("yPrev").addEventListener("click", function () { setMonth(monthAdd(month(), -12)); });
+  $("yNext").addEventListener("click", function () { setMonth(monthAdd(month(), 12)); });
+  $("aggSeg").addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (b) { aggMode = b.dataset.v; renderAgg(); } });
+  $("repSeg").addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (b) { repMode = b.dataset.v; renderReport(); } });
+  $("aggCsv").addEventListener("click", exportAgg);
+  $("modes").addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (!b) return; mode = b.dataset.mode; renderForm(); });
+  ["fAmount", "fDr", "fCr"].forEach(function (id) { $(id).addEventListener("input", renderPreview); $(id).addEventListener("change", renderPreview); });
+  $("fCancel").addEventListener("click", function () { resetForm(); renderForm(); });
+  $("form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var date = $("fDate").value, amt = Number($("fAmount").value), dr = $("fDr").value, cr = $("fCr").value, err = "";
+    if (!date) err = "日付を入力してください。";
+    else if ($("fAmount").value === "") err = "金額を入力してください。";
+    else if (!Number.isInteger(amt) || amt <= 0) err = "金額は1円以上の整数で入力してください。";
+    else if (!dr || !cr) err = "借方と貸方を選んでください。";
+    else if (dr === cr) err = "借方と貸方には別の科目を選んでください。";
+    $("fError").textContent = err;
+    if (err) return;
+    var memo = $("fMemo").value.trim(), wasEdit = !!editingId;
+    if (editingId) {
+      var e = state.entries.filter(function (x) { return x.id === editingId; })[0];
+      if (e) { e.date = date; e.amount = amt; e.dr = dr; e.cr = cr; e.memo = memo; }
+    } else addEntry(date, dr, cr, amt, memo);
+    resetForm();
+    $("month").value = date.slice(0, 7);
+    commit();
+    toast(wasEdit ? "仕訳を更新しました。" : "仕訳を追加しました。");
+  });
+  $("addBtns").addEventListener("click", function (ev) { var b = ev.target.closest("button"); if (b) openAcc(null, b.dataset.kind); });
+  $("hNewAcc").addEventListener("click", function () { openAcc(null, "sec"); });
+  $("acKind").addEventListener("change", accFields);
+  $("acOk").addEventListener("click", saveAcc);
+  $("acNo").addEventListener("click", function () { closeDlg($("accDlg")); });
+  $("bOk").addEventListener("click", applyBalance);
+  $("bNo").addEventListener("click", function () { closeDlg($("balDlg")); });
+  $("sOk").addEventListener("click", applySell);
+  $("sNo").addEventListener("click", function () { closeDlg($("sellDlg")); });
+  $("uOk").addEventListener("click", applyBuy);
+  $("uNo").addEventListener("click", function () { closeDlg($("buyDlg")); });
+  $("hAdd").addEventListener("click", addHolding);
+  $("csvFile").addEventListener("change", function () {
+    var f = this.files[0]; $("csvError").textContent = "";
+    if (!f) return;
+    var r = new FileReader();
+    r.onload = function () {
+      try {
+        var rows = parseCSV(decode(r.result));
+        if (!rows.length) throw new Error();
+        setupCsv(rows);
+      } catch (e) { $("csvMap").hidden = true; $("csvError").textContent = "CSVを読み取れませんでした。ファイルを確認してください。"; }
+    };
+    r.readAsArrayBuffer(f);
+  });
+  $("mHead").addEventListener("change", renderCsvPreview);
+  $("csvImport").addEventListener("click", importCsv);
+  $("exJson").addEventListener("click", function () { download("shisan-backup_" + today() + ".json", JSON.stringify(state, null, 1), "application/json"); });
+  $("imJson").addEventListener("change", function () {
+    var f = this.files[0], self = this; if (!f) return;
+    var r = new FileReader();
+    r.onload = function () {
+      var d = null;
+      try { d = normalize(JSON.parse(r.result)); } catch (e) {}
+      self.value = "";
+      if (!d) { toast("バックアップファイルを読み取れませんでした。"); return; }
+      state = d; resetForm(); commit(); toast("バックアップを読み込みました。");
+    };
+    r.readAsText(f);
+  });
+  $("exCsv").addEventListener("click", function () {
+    var rows = [["日付", "借方科目", "貸方科目", "金額", "摘要"]];
+    state.entries.slice().sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : a.id - b.id; }).forEach(function (e) {
+      rows.push([e.date, accName(e.dr), accName(e.cr), e.amount, e.memo]);
+    });
+    download("shiwake_" + today() + ".csv", csvText(rows), "text/csv;charset=utf-8");
+  });
+
+  document.addEventListener("focusin", function (ev) { if (/^(INPUT|SELECT|TEXTAREA)$/.test(ev.target.tagName) && ev.target.type !== "file" && ev.target.type !== "checkbox") document.body.classList.add("kb"); });
+  document.addEventListener("focusout", function () { setTimeout(function () { var a = document.activeElement; if (!a || !/^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName)) document.body.classList.remove("kb"); }, 50); });
+
+  /* ---------- init ---------- */
+  load();
+  $("month").value = today().slice(0, 7);
+  $("fDate").value = today(); $("hDate").value = today();
+  renderAll();
+  syncStatus(localNote());
+  initSync();
+})();
+</script>
+</body>
+</html>
